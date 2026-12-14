@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Notes
+- Notes are .md files in src/notes, loaded via import.meta.glob in src/lib/notes.ts; topic/subtopic from frontmatter, else folder names. Why: drop in notes without UI changes.
+- Navigation layers live in URL search params (topic, sub, note, q) on /. Why: shareable, back button works.
