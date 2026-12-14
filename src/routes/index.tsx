@@ -76,13 +76,13 @@ function Index() {
         ) : sub && topic ? (
           <>
             <Back search={{ topic }} label={`Back to ${topic}`} />
-            <h2 className="mb-6 text-sm uppercase tracking-widest text-foreground">{topic} / {sub}</h2>
+            <h2 className="mb-6 text-sm uppercase tracking-widest text-muted-foreground">{topic} / {sub}</h2>
             <NoteList list={notes.filter((n) => n.topic === topic && n.subtopic === sub)} empty="No notes here yet." />
           </>
         ) : topic ? (
           <>
             <Back label="Back to Topics" />
-            <h2 className="mb-6 text-sm uppercase tracking-widest text-foreground">{topic}</h2>
+            <h2 className="mb-6 text-sm uppercase tracking-widest text-muted-foreground">{topic}</h2>
             <div className="flex flex-wrap justify-center gap-3">
               {countBy(notes.filter((n) => n.topic === topic), "subtopic").map(([s, c]) => (
                 <Pill key={s} label={s} count={c} search={{ topic, sub: s }} />
