@@ -1,11 +1,8 @@
-import { useEffect, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Shuffle } from "lucide-react";
 import { z } from "zod";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { notes, countBy } from "@/lib/notes";
-import { quotes, randomQuoteIndex } from "@/lib/quotes";
 
 const searchSchema = z.object({
   topic: z.string().optional(),
@@ -43,39 +40,6 @@ function Back({ label, search }: { label: string; search?: S }) {
   return <Link to="/" search={search ?? {}} className="mb-8 inline-block text-sm text-muted-foreground hover:text-foreground">← {label}</Link>;
 }
 
-function RandomQuote() {
-  const [index, setIndex] = useState(0);
-
-  useEffect(() => {
-    setIndex(randomQuoteIndex(quotes.length));
-  }, []);
-
-  const quote = quotes[index] ?? quotes[0];
-  if (!quote) return null;
-
-  return (
-    <section aria-label="Random quote" className="mx-auto mt-8 max-w-xl">
-      <blockquote
-        key={index}
-        aria-live="polite"
-        aria-atomic="true"
-        className="text-balance font-serif text-lg italic leading-relaxed text-foreground animate-in fade-in duration-300 md:text-xl"
-      >
-        “{quote}”
-      </blockquote>
-      <button
-        type="button"
-        onClick={() => setIndex((current) => randomQuoteIndex(quotes.length, current))}
-        className="mt-3 inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs text-muted-foreground transition-colors outline-hidden hover:text-primary focus-visible:ring-2 focus-visible:ring-ring"
-        aria-label="Shuffle quote"
-      >
-        <Shuffle className="size-3.5" aria-hidden="true" />
-        Shuffle
-      </button>
-    </section>
-  );
-}
-
 function Index() {
   const { topic, sub, note, q } = Route.useSearch();
   const navigate = Route.useNavigate();
@@ -99,7 +63,6 @@ function Index() {
   return (
     <main className="mx-auto max-w-3xl px-6 py-20 text-center">
       <h1 className="font-serif text-4xl tracking-tight text-foreground">Notes</h1>
-      {!topic && !sub && !query && <RandomQuote />}
       <input
         value={q ?? ""}
         onChange={(e) => navigate({ to: ".", search: (p) => ({ ...p, q: e.target.value || undefined }), replace: true })}
