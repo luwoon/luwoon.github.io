@@ -32,3 +32,4 @@ use the editor.
 ## Notes
 - Notes are .md files in src/notes, loaded via import.meta.glob in src/lib/notes.ts; topic/subtopic from frontmatter, else folder names. Why: drop in notes without UI changes.
 - Navigation layers live in URL search params (topic, sub, note, q) on /. Why: shareable, back button works.
+- Quotes are .md files in src/quotes, loaded via import.meta.glob in src/lib/quotes.ts; each bullet is one quote. Why: edit quote collections without adding them to notes navigation or changing UI code.
