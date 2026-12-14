@@ -109,7 +109,6 @@ function NoteList({ list, empty }: { list: typeof notes; empty: string }) {
         <li key={n.slug}>
           <Link to="/" search={{ note: n.slug }} className="flex items-center justify-between py-3 text-foreground hover:text-primary">
             <span>{n.title}</span>
-            <span className="text-xs text-muted-foreground">.md</span>
           </Link>
         </li>
       ))}
