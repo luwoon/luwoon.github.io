@@ -1,3 +1,4 @@
+## Sleep
 ### How to Make Your Brain Your Best Friend by Rachel Barr
 - The brain thrives on ritual and repetition. When your sleep and wake times are erratic, your brain starts to panic. Should it churn out melatonin, the sleep hormone? Or is it time to unleash cortisol to jolt you awake? The entire system starts to wobble, leading to bleary mornings and restless nights.
 - The trouble with early rising is that it can chop off the tail end of your sleep cycle—the part that is rich in REM sleep. As the night progresses, REM phases get longer, reaching their peak in the early morning hours. So, if you are up with the roosters without getting your full 7- hours, you risk missing out on a significant portion of your REM sleep. This matters because without enough REM, our moods and emotions can go haywire.

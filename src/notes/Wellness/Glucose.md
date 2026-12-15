@@ -1,3 +1,4 @@
+## Glucose
 ### Glucose Revolution by Jessie Inchauspe
 - The right order is fiber first, protein and fat second, starches and sugars last.
 - If you eat the items of a meal in the right order, you reduce your overall glucose spike by 73 percent, as well as your insulin spike by 48 percent. This is true for anyone, with or without diabetes.

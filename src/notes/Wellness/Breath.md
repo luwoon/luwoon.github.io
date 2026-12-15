@@ -1,3 +1,4 @@
+## Breath
 ### Breath by James Nestor
 - Simply training yourself to breathe through your nose could cut total exertion in half and offer huge gains in endurance. The athletes felt invigorated while nasal breathing rather than exhausted.
 - Find the best heart rate for exercise by subtracting your age from 180. The result is the maximum your body can withstand to stay in the aerobic state. Long bouts of training and exercise can happen below this rate but never above it, otherwise the body will risk going too deep into the anaerobic zone for too long. Instead of feeling invigorated and strong after a workout, you would feel tired, shaky, and nauseated.

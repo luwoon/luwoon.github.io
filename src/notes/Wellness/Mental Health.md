@@ -1,3 +1,4 @@
+## Mental Health
 ### The 5 Types of Wealth by Sahil Bloom
 - Three core pillars of mental wealth:
     - Purpose: The clarity of defining your unique vision and focus that creates meaning and aligns short- and long-term decision making; the unwillingness to live someone else's life

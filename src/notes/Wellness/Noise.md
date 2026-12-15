@@ -1,3 +1,4 @@
+## Noise
 ### The Comfort Crisis by Michael Buster
 - Today's jarring background noises spur the same fight-or-flight response. These noises are nearly constant. This makes our hormones behave like a slow-dripping water torture, and the constant noise is more than enough to stress us out.
 - The World Health Organization found that the constant stream of decibels we live in is, quite literally, taking years off our lives.

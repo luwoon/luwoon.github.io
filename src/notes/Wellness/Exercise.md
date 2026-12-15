@@ -1,3 +1,4 @@
+## Exercise
 ### Glucose Revolution by Jessie Inchauspe
 - If we sit in a chair for an hour after eating cake, the glucose will accumulate in our body and cause a spike. If we exercise instead, the glucose will almost immediately be used up by our muscles. It will not accumulate and cause a spike.
 - You can work out at any time up to 70 minutes after the end of your meal to curb a glucose spike. 70 minutes is around the time when that spike reaches its peak, so using your muscles before that is ideal You can also use your muscles acutely in a push-up, a squat, a plank, or a weight-lifting exercise. Resistance exercise has been shown to decrease the glucose spike by up to 30 percent and the size of further spikes over the following 24 hours by 35 percent.

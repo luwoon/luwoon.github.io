@@ -1,3 +1,4 @@
+## Social Health
 ### The 5 Types of Wealth by Sahil Bloom
 - Social wealth is defined by a few deep, meaningful, healthy relationships and a fulfilling breadth of surface ties throughout your community or culture.
 - These deep, meaningful, healthy relationships with a few select individuals will always provide a stable basis of support and love; they are the people with whom you can celebrate life's sweetness and mourn life's bitterness.
