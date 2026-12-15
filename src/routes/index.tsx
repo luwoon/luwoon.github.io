@@ -29,7 +29,7 @@ export const Route = createFileRoute("/")({
 type S = { topic?: string; sub?: string };
 function Pill({ label, count, search }: { label: string; count: number; search: S }) {
   return (
-    <Link to="/" search={search} className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-5 py-2 text-sm text-foreground transition-all hover:-translate-y-0.5 hover:border-primary hover:text-primary">
+    <Link to="/" search={search} className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-5 py-2 text-sm text-foreground transition-all hover:-translate-y-0.5 hover:border-foreground/50">
       {label}
       <span className="rounded-full bg-muted px-2 py-0.5 text-xs text-muted-foreground">{count}</span>
     </Link>
@@ -63,7 +63,7 @@ function Index() {
   return (
     <main className="mx-auto max-w-3xl px-6 py-20 text-center">
       <h1>
-        <Link to="/" search={{}} className="font-serif text-4xl tracking-tight text-foreground transition-colors hover:text-primary">
+        <Link to="/" search={{}} className="font-serif text-4xl tracking-tight text-foreground transition-colors hover:underline hover:underline-offset-8 hover:decoration-foreground/40">
           Notes
         </Link>
       </h1>
@@ -72,7 +72,7 @@ function Index() {
         onChange={(e) => navigate({ to: ".", search: (p) => ({ ...p, q: e.target.value || undefined }), replace: true })}
         placeholder="Search notes…"
         aria-label="Search notes"
-        className="mx-auto mt-6 block w-full max-w-sm rounded-full border border-border bg-transparent px-5 py-2 text-sm text-foreground outline-hidden placeholder:text-muted-foreground focus:border-primary"
+        className="mx-auto mt-6 block w-full max-w-sm rounded-full border border-border bg-transparent px-5 py-2 text-sm text-foreground outline-hidden placeholder:text-muted-foreground focus:border-foreground/40"
       />
       <div key={key} className="mt-12 animate-in fade-in slide-in-from-bottom-2 duration-300">
         {query ? (
@@ -111,7 +111,7 @@ function NoteList({ list, empty }: { list: typeof notes; empty: string }) {
     <ul className="mx-auto max-w-md divide-y divide-border text-left">
       {list.map((n) => (
         <li key={n.slug}>
-          <Link to="/" search={{ note: n.slug }} className="flex items-center justify-between py-3 text-foreground hover:text-primary">
+          <Link to="/" search={{ note: n.slug }} className="flex items-center justify-between py-3 text-foreground transition-colors hover:underline hover:underline-offset-4 hover:decoration-foreground/40">
             <span>{n.title}</span>
           </Link>
         </li>
