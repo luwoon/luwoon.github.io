@@ -1,3 +1,4 @@
+## Beliefs
 ### Beyond Belief by Martha Beck
 - A belief can be helpful without being universal or even strictly true.
 - A belief can be informed by facts, but it does not require certainty. It is provisional—open to revision when new evidence arrives.

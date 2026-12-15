@@ -1,3 +1,4 @@
+## Thinking
 ### Clear Thinking by Shane Parish
 - A little knowledge can be a dangerous thing.
 - Confidence can blind us to risk.

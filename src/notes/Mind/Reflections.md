@@ -1,3 +1,4 @@
+## Reflections
 ### Awaken the Giant Within by Tony Robbins
 - Evening power questions: What have I given today? What did I learn today? What did I contribute or improve? What did I enjoy? How has today added to the quality of my life or how can I use today as an investment in my future?
 ### Make Time by Jake Knapp and John Zeratsky

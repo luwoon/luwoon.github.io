@@ -1,3 +1,4 @@
+## Thought Management
 ### 101 Essays That Will Change The Way You Think by Brianna Wiest
 - External events do not create meaning or fulfilment or contentment; how we think about them does.
 - The solution to most of your problems is just changing the way you think about them.

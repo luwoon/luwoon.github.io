@@ -1,3 +1,4 @@
+## Thoughts
 ### As a Man Thinketh by James Allen
 - What is our experience of life, but the sum total of our thoughts over time?
 - If you wish to protect your body from sickness, purify your mind. If you wish to be physically attractive, beautify your mind. Thoughts of jealousy, hatred, apathy, disappointment, and despair rob the body of its natural radiance.

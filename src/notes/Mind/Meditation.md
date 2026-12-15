@@ -1,3 +1,4 @@
+## Meditation
 ### Life's Amazing Secrets by Gaur Gopal Das
 - We experience worry and anxiety in life because we take things out of perspective. Meditation enables us to look down at all our anxieties, problems and worries through a higher vantage-point, thus giving us a great sense of peace and calmness. Through meditation we become the best versions of ourselves.
 ### The Book of Joy by Dalai Lama XIV, Desmond Tutu, and Douglas Carlton Abrams
