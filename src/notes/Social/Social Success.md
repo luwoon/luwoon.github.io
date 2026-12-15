@@ -1,3 +1,4 @@
+## Social Success
 ### As a Man Thinketh by James Allen
 - In business and all other relationships, people prefer a calm, even-keeled partner. The more peaceful a person becomes, the greater their success and influence. Others will trust them, be drawn to them, and lean on them in times of trouble.
 ### Don't Sweat the Small Stuff at Work by Richard Carlson

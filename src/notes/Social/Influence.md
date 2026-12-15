@@ -1,3 +1,4 @@
+## Influence
 ### Becoming Bulletproof by Evy Poumpouras
 - Influence is about using subtle strategies to affect someone’s mindset or behaviour to get what you want while staying true to who you are. Influence is dependent on creating a genuine connection with another person. In order to mentally sway someone, they must first trust you. And trust comes through building rapport—a mutual investment of time, attention, and energy between two people. Rapport is that magical thing that happens when two people fall into sync. It can almost feel like you are reading each other’s minds.
 - When you show deep empathy towards others, their defensive energy goes down, and positive energy replaces it.

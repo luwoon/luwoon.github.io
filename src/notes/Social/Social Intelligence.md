@@ -1,3 +1,4 @@
+## Social Intelligence
 ### 101 Essays That Will Change The Way You Think by Brianna Wiest
 - Socially intelligent people never overgeneralize other people through their behaviours. They do not use "you always" or "you never" to illustrate a point. Likewise, they root their arguments in statements that begin with "I feel" as opposed to "you are". They do this because choosing language that feels unthreatening to someone is the best way to get them to open up to your perspective and actually create the dialogue that will lead to the change you desire.
 ### The Daily Laws by Robert Greene

@@ -1,3 +1,4 @@
+## Connections
 ### Clear Thinking by Shane Parish
 - No technique has been more responsible for my success in life than studying and adopting the good models of others." —Peter Kaufman
 - You adopt the thoughts and feelings, the attitudes and standards of the people around you.

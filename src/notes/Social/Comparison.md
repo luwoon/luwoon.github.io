@@ -1,3 +1,4 @@
+## Comparison
 ### Life's Amazing Secrets by Gaur Gopal Das
 - The late Steve Jobs believed that competing with others was a distraction from your own inner creativity. To not strive for originality would have been disastrous for Apple. If we compare ourselves with others too much, we succumb to ordinariness.
 ### Love for Imperfect Things by Haemin Sunim
