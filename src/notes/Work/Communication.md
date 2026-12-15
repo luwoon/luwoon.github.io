@@ -1,0 +1,53 @@
+### Essential Business Communication Skills Professional Certificate by LinkedIn Learning
+- The three most powerful elements of communication are vocal—how we sound, visual—how we look and carry ourselves, and verbal—the words we use to communicate.
+- The spotlight effect is a psychological phenomenon by which people tend to believe they are being noticed more than they actually are. When thrown into unfamiliar situations with many people around, because we think we are at the center of our own worlds, we think we are at the center of everybody else's world. In reality, everyone is just thinking about themselves.
+- People tend to have unrealistic expectations that a great and confident communicator is someone who is perfect and never says a non-word or filler word. If you are connecting with other human beings, it is not about being perfect. It is about building a connection with others.
+- Think "it is not about me, it is about the audience". Stop being so self-conscious and start thinking about serving the audience. Stop thinking about yourself. By keeping your thoughts outward focused, it allows you to be less self-conscious.
+- It is not about you. Get into a mindset of service and remember that you are here to serve the audience. Learn how to think more outward and become audience-conscious.
+- We often feel nervous because we want everybody to like us and love our presentation. If you fall victim to this kind of thinking, if you try to please everyone, you will please no one. Not everyone is going to love your presentation, and that is okay. The reality is if you try to please everyone and focus too much on that, you end up pleasing no one.
+- We get so caught up in worry about what other people are thinking about us that it cripples us from being able to add value to others. No one is thinking about you. They are thinking about themselves.
+- If you feel that you are in a peak or heightened emotional state, take 30 seconds and breathe.
+- When you notice someone shareing something with heightened emotions, ask three follow-up questions. For example, "Hey, what is causing you all the stress?" "What has contributed to the stress?" "Is there more to the story?" This technique not only helps you improve your emotional intelligence by helping you become more in tune with people's emotions, but it also helps you deepen your relationships with the people you care about.
+- Learn how to listen with your eyes. Learn to become more present with your eyes and listen to the other person's body language. People communicate with more than just words. They also communicate what they are thinking and how they are feeling with their body. The body never lies.
+- Remove all distractions that rob you of presence.
+- One of the simplest rules that has helped me make sure my content is relevant is the "So what? Rule". It helps you make the talk more relevant and forces you to think about what the audience needs.
+- Be really clear on the purpose of the presentation. What do you want the audience to think? What do you want the audience to feel? What do you want the audience to do? What do you hope to achieve with your presentation?
+- Identify only three to four main points. If you have more than this, you are most likely going to overwhelm the audience and your message will not be clear.
+- I like to think of this as being in court. If I want to win this court case, what evidence would I have to provide the jury to convince them of my point? Add studies, statistics, stories, analogies, metaphors, similes, pictures, and videos.
+- The first sentence is critical. We have to be able to hook their attention right away. Begin with a strong opening to grab the audience's attention. This could be a provocative question, a relevant quote, a surprising fact, or even a short anecdote that relates to the topic.
+- Immediately after the hook, clarify what you aim to achieve with the presentation. Make sure this is clear and concise, and make sure it is a statement that outlines the problem you are addressing and the value you aim to provide.
+- Next, introduce yourself. Briefly introduce your credentials, focusing on why you are qualified to speak on this subject, and potentially share an origin story here. Given your specialized knowledge and background, this would be a moment to establish your credibility.
+- Provide a quick overview of the presentation and what it is going to cover. A bullet point list is effective here. It sets expectations and helps the audience know what to look out for.
+- Do not forget to be conversational and humorous. Set the tone by bringing a little fun. It will enhance the relatability.
+- In the conclusion, stress the benefits by summarizing the key modules you just spoke about. The conclusion is the part that people often remember best, so take your time to craft a succinct, powerful conclusion.
+- Finish with a simple call to action.
+- Breathe from your belly.
+- Vary your rate of speech to add clarity.
+- Anytime anything becomes default with your communication skills, it becomes non-functional. The human brain is fascinating. The moment it detects anything that is repetitive, it naturally tunes out. This is why varying your rate of speech is critical if you want to engage others for extended periods of time.
+- If what you are speaking about is really important, slow down. This acts as a verbal highlight indicating to the other person: This part is important and critical. Whereas if it is not as important, you can speed up.
+- Use volume to radiate more confidence when speaking.
+- When you have strong levels of volume, it helps you come across with more confidence, authority, vitality, and enthusiasm. It helps show people that you believe in what you are saying.
+- You could also use volume to highlight the things you are saying. You can create more clarity with volume by using it intentionally to highlight certain parts of your communication.
+- When you are speaking to people online, look into the camera 100% of the time.
+- When it comes to eye contact for in-person communication, do not scan. People know you are not looking at them. Do not look sequentially. This is when you follow the same sequence with the eye contact over and over again. Do not look at people for too long. Do not look too quickly. It will be hard for people to trust you if you do that.
+- Finish one thought with one person and look that person directly in the eyes. That should take about three to five seconds. Then you move to the next, finish the next thought with the next person. Then after that, you can move back to another person in the room.
+- Talk with your hands to show confidence.
+- Move with purpose and impact.
+- Enhance your physical presence by learning how to move around with your body.
+- Move to show a change in time. The past is always on your right and the future is always on your left.
+- Move to show a change in growth. Things grow from the right to the left.
+- Use movement to show sequence. Numbers grow from right to left.
+- Communicate with your face.
+- Often, one of the main reasons why we are shaking when we feel nervous is because there is excess adrenaline in our bodies. The easiest way to get rid of adrenaline is to do star jumps.
+- Great communicators are not just good talkers, they are great listeners.
+- Listen for the big picture to make strategic decisions.
+- Practice listening to the big picture by distilling every meeting or presentation you attend into one sentence.
+- You are good at evaluative listening if you consistently ask, "Is the evidence credible? Are the pros and cons clear? What is missing?" Get better at noticing and evaluating evidence. It helps you figure out whether a message and the messenger are accurate, and helps you make good decisions.
+- Try not to get caught up in all those granular details and concerns and all of the newness of it. Instead, focus on the broader implication, such as the financial upside, long-term scalability, and potential for an enhanced experience for clients.
+- 'Why' questions can sound like blame. 'What' questions sound more neutral and curious. What happened? What led to that decision?
+- If you focus on the process or the system instead of the person, it feels less like blame and more like problem-solving.
+- Focusing on the future instead of the past often helps keep the discussion process-centered.
+- Ditch closed-ended questions for open-ended ones. A closed question can create defensiveness because it forces one-word responses, and that likely oversimplifies a complex issue. Open-ended questions invite fuller answers.
+- Ask questions that sharpen understanding.
+- Try explaining the idea to someone outside of the organization. If you can do it clearly and concisely, you have captured the essence.
+- Summarize to drive alignment.

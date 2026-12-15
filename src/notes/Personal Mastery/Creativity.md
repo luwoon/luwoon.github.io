@@ -1,0 +1,25 @@
+### How to Make Your Brain Your Best Friend by Rachel Barr
+- Create without judgment. Embrace the act of creating purely for its own sake, without worrying about the outcome. Let go of perfectionism and allow yourself to produce work that may not be considered "good" by traditional standards.
+- Integrate creativity into your daily routine. Find small moments in your day to express yourself creatively, whether that is doodling, writing, or engaging in any other form of art. Aim for small, consistent efforts.
+- Explore unfamiliar art forms. Step outside your comfort zone by trying new genres, mediums, or styles of art. Challenge yourself to engage with works that do not immediately resonate with your identity or preferences.
+### Love for Imperfect Things by Haemin Sunim
+- New ideas often come from the margins, where people question and challenge the norms set by the mainstream. Rather than lamenting that you are an outsider, use your unique position to your advantage and create something original and interesting.
+### Mastery by Robert Greene
+- Masters manage to retain a sizeable portion of their childhood spirit despite the pressures and demands of adulthood. Although they have profound knowledge of a subject, their minds remain open to alternative ways of seeing and approaching problems. They retain a childlike excitement about their field and a playful approach.
+- To express this creative force is our greatest desire, and the stifling of it the source of our misery. What kills the creative force is not age or a lack of talent, but our own spirit, our own attitude. We become too comfortable with the knowledge we have gained in our apprenticeships. We grow afraid of entertaining new ideas and the effort that this requires. To think more flexibly entails a risk—we could fail and be ridiculed.
+- If you need everything in your life to be simple and safe, this open-ended nature of the task will fill you with anxiety. If you are worried about what others might think and about how your position in the group might be jeopardized, then you will never really create anything. You will unconsciously tether your mind to certain conventions, and your ideas will grow stale and flat. If you are worried about failure or going through a period of mental and financial instability, your worries will be reflected in the results. Think of yourself as an explorer. You cannot find anything new if you are unwilling to leave the shore.
+- Pay greater attention to the relationships between things, because that will give you a greater feel for the picture as a whole.
+- It is always best to choose a task that is slightly above you, one that might be considered ambitious on your part. The higher the goal, the more energy you will call up from deep within. You will rise to the challenge because you have to, and will discover creative powers in yourself that you never suspected.
+- You must develop the habit of suspending the need to judge everything that crosses your path. You consider and even momentarily entertain viewpoints opposite to your own, seeing how they feel. You observe a person or event for a length of time, deliberately holding yourself back from forming an opinion. You seek out what is unfamiliar—for instance, reading books from unfamiliar writers in unrelated fields or from different schools of thought. You do anything to break up your normal train of thinking and your sense that you already know the truth.
+- When we see or experience something we must be able to look at it from several angles, to see other possibilities beyond the obvious ones. We imagine that the objects around us can be used and co-opted for difference purposes.
+- Read journals and books from all different fields. Sometimes you will find an interesting anomaly in an unrelated discipline that may have implications for your own.
+- The work that you envision will stir up controversy and ruffle some feathers. In opting for something that has deep personal appeal to you, you will naturally move in an unorthodox direction.
+- It is a world teeming with critical problems and opportunities, best solved and seized by entrepreneurs - individuals or small groups who think independently, adapt quickly, and possess unique perspectives. Your individualized, creative skills will be at a premium.
+- The game you want to play is different: to instead find a niche in the ecology that you can dominate.
+### Same as Ever by Morgan Housel
+- If your job is to be creative and think through tough problems, then time spent wandering around a park or aimlessly lounging on a couch might be your most valuable hours.
+- People can get some of their most important work done outside of work, when they are free to think and ponder.
+- Without structuring time to think and be curious, you wind up less efficient during the hours that are devoted to sitting at your desk cranking out work.
+### The Gifts of Imperfection by Brene Brown
+- The only unique contribution that we will ever make in this world will be born of our creativity.
+- Creativity helps us stay mindful that what we bring to the world is completely original and cannot be compared.

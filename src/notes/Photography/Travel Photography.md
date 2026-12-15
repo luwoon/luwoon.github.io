@@ -1,0 +1,5 @@
+### The Digital Photography Book by Scott Kelby
+- The problem with capturing something so large is that you are surrounded by distracting stuff—everything from tourists to street lamps. That is why I recommend zooming in and focusing on just one important part of the structure, bringing the viewer something they would not see if they were just standing there.
+- Frame your shots to avoid any clutter and noise, and watch for distracting elements that sneak into the top and sides of your frame.
+- When shooting food, use the lowest-numbered f-stop you can, zoom in tight, so you have a very shallow depth of field, and do not try to shoot the entire dish—just show a part of it. Lastly, tilt your camera at a 45 degree angle to help give the shot some energy.
+- Choose and frame your shots to give them a sense of timelessness, so your images will not wind up looking more like snapshots. Hide all the modern stuff that puts a time stamp on them, so you will come away with much strong images.
