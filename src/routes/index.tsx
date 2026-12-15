@@ -63,7 +63,7 @@ function Index() {
   return (
     <main className="mx-auto max-w-3xl px-6 py-20 text-center">
       <h1>
-        <Link to="/" search={{}} className="font-serif text-4xl tracking-tight text-foreground transition-colors hover:underline hover:underline-offset-8 hover:decoration-foreground/40">
+        <Link to="/" search={{}} className="font-serif text-4xl tracking-tight text-foreground">
           Notes
         </Link>
       </h1>
@@ -111,7 +111,7 @@ function NoteList({ list, empty }: { list: typeof notes; empty: string }) {
     <ul className="mx-auto max-w-md divide-y divide-border text-left">
       {list.map((n) => (
         <li key={n.slug}>
-          <Link to="/" search={{ note: n.slug }} className="flex items-center justify-between py-3 text-foreground transition-colors hover:underline hover:underline-offset-4 hover:decoration-foreground/40">
+          <Link to="/" search={{ note: n.slug }} className="flex items-center justify-between py-3 text-foreground transition-colors hover:text-muted-foreground">
             <span>{n.title}</span>
           </Link>
         </li>
