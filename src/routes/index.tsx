@@ -6,7 +6,6 @@ import { notes, countBy } from "@/lib/notes";
 
 const searchSchema = z.object({
   topic: z.string().optional(),
-  sub: z.string().optional(),
   note: z.string().optional(),
   q: z.string().optional(),
 });
@@ -26,7 +25,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-type S = { topic?: string; sub?: string };
+type S = { topic?: string };
 function Pill({ label, count, search }: { label: string; count: number; search: S }) {
   return (
     <Link to="/" search={search} className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-5 py-2 text-sm text-foreground transition-all hover:-translate-y-0.5 hover:border-foreground/50">
@@ -41,14 +40,14 @@ function Back({ label, search }: { label: string; search?: S }) {
 }
 
 function Index() {
-  const { topic, sub, note, q } = Route.useSearch();
+  const { topic, note, q } = Route.useSearch();
   const navigate = Route.useNavigate();
   const current = note ? notes.find((n) => n.slug === note) : undefined;
 
   if (current) {
     return (
       <main className="mx-auto max-w-2xl px-6 py-16 animate-in fade-in duration-300">
-        <Back search={{ topic: current.topic, sub: current.subtopic }} label="Back" />
+        <Back search={{ topic: current.topic }} label="Back" />
         <article className="prose-notes">
           <ReactMarkdown remarkPlugins={[remarkGfm]}>{current.body}</ReactMarkdown>
         </article>
@@ -58,7 +57,7 @@ function Index() {
 
   const query = (q ?? "").toLowerCase().trim();
   const results = query ? notes.filter((n) => (n.title + " " + n.body).toLowerCase().includes(query)) : [];
-  const key = query ? "q" : sub ? `s-${sub}` : topic ? `t-${topic}` : "root";
+  const key = query ? "q" : topic ? `t-${topic}` : "root";
 
   return (
     <main className="mx-auto max-w-3xl px-6 py-20 text-center">
@@ -77,21 +76,11 @@ function Index() {
       <div key={key} className="mt-12 animate-in fade-in slide-in-from-bottom-2 duration-300">
         {query ? (
           <NoteList list={results} empty="No matching notes." />
-        ) : sub && topic ? (
-          <>
-            <Back search={{ topic }} label={`Back to ${topic}`} />
-            <h2 className="mb-6 text-sm uppercase tracking-widest text-muted-foreground">{topic} / {sub}</h2>
-            <NoteList list={notes.filter((n) => n.topic === topic && n.subtopic === sub)} empty="No notes here yet." />
-          </>
         ) : topic ? (
           <>
             <Back label="Back to Topics" />
             <h2 className="mb-6 text-sm uppercase tracking-widest text-muted-foreground">{topic}</h2>
-            <div className="flex flex-wrap justify-center gap-3">
-              {countBy(notes.filter((n) => n.topic === topic), "subtopic").map(([s, c]) => (
-                <Pill key={s} label={s} count={c} search={{ topic, sub: s }} />
-              ))}
-            </div>
+            <NoteList list={notes.filter((n) => n.topic === topic)} empty="No notes here yet." />
           </>
         ) : (
           <div className="flex flex-wrap justify-center gap-3">
