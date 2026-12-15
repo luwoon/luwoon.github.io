@@ -1,3 +1,4 @@
+## Communication
 ### Essential Business Communication Skills Professional Certificate by LinkedIn Learning
 - The three most powerful elements of communication are vocal—how we sound, visual—how we look and carry ourselves, and verbal—the words we use to communicate.
 - The spotlight effect is a psychological phenomenon by which people tend to believe they are being noticed more than they actually are. When thrown into unfamiliar situations with many people around, because we think we are at the center of our own worlds, we think we are at the center of everybody else's world. In reality, everyone is just thinking about themselves.

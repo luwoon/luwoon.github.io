@@ -1,3 +1,4 @@
+## Storytelling
 ### Same as Ever by Morgan Housel
 - The best story wins. Not the best idea, or the right idea, or the most rational idea. Just whoever tells a story that catches people’s attention and gets them to nod their heads is the one who tends to be rewarded. Great ideas explained poorly can go nowhere.
 - There is too much information in the world for everyone to calmly sift through the data, looking for the most rational, most correct answer. People are busy and emotional, and a good story is always more powerful and persuasive than ice-cold statistics.

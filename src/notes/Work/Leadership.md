@@ -1,3 +1,4 @@
+## Leadership
 ### Anything You Want by Derek Sivers
 - I learned a hard lesson in hindsight: Trust, but verify. Remember it when delegating.
 ### Awaken the Giant Within by Tony Robbins

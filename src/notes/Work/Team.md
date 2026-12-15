@@ -1,3 +1,4 @@
+## Team
 ### Hidden Potential by Adam Grant
 - Collective intelligence depends less on people's cognitive skills than their prosocial skills. The best teams have the most team players—people who excel at collaborating with others.
 - It is about figuring out what the group needs and enlisting everyone's contributions. Although it is nice to have a savant or two on the team, they do little good if no one else sees their value and people pursue their own agendas.

@@ -1,3 +1,4 @@
+## Business
 ### Anything You Want by Derek Sivers
 - Do not pursue business just for your own gain. Only answer the calls for help.
 - The Tao of business: Care about your customers more than about yourself, and you will do well.

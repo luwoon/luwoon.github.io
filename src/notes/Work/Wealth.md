@@ -1,3 +1,4 @@
+## Wealth
 ### Awaken the Giant Within by Tony Robbins
 - The key to wealth is to be more valuable. Devise a way to consistently add real value to people's lives, and you will prosper.
 ### The 5 Types of Wealth by Sahil Bloom
