@@ -1,3 +1,4 @@
+## Emotion Management
 ### 101 Essays That Will Change The Way You Think by Brianna Wiest
 - Emotionally strong people do not assign value to everything they feel.
 ### A New Earth by Eckhart Tolle

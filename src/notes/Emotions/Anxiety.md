@@ -1,3 +1,4 @@
+## Anxiety
 ### Emotional Intelligence by Daniel Goleman
 - Worriers need to actively challenge the worrisome thoughts; failing this, the worry spiral will keep coming back. Take a critical stance toward their assumptions: Is it very probably that the dreaded event will occur? Is it necessarily the case that there is only one or no alternative to letting it happen? Are there constructive steps to be taken? Does it really help to run through these same anxious thoughts over and over?
 - When a worry is allowed to repeat over and over unchallenged, it gains in persuasive power; challenging it by contemplating a range of equally plausible points of view keeps the one worried thought from being naively taken as true.

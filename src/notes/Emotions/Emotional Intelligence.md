@@ -1,3 +1,4 @@
+## Emotional Intelligence
 ### Emotional Intelligence by Daniel Goleman
 - Those who can manage their emotional lives with more calm and self-awareness seem to have a distinct and measurable health advantage, as has now been confirmed by many studies.
 - I was told by a sports psychologist who coaches U.S. Olympic teams, everyone has put in the requisite ten thousand-plus hours of practice, so success hinges on the athlete's mental game.

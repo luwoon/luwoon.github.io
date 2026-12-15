@@ -1,3 +1,4 @@
+## Anger
 ### Awareness by Anthony de Mello
 - There is not a single evil in the world that you cannot trace to fear.
 - It is only when you are afraid that you become angry.
