@@ -62,7 +62,11 @@ function Index() {
 
   return (
     <main className="mx-auto max-w-3xl px-6 py-20 text-center">
-      <h1 className="font-serif text-4xl tracking-tight text-foreground">Notes</h1>
+      <h1>
+        <Link to="/" search={{}} className="font-serif text-4xl tracking-tight text-foreground transition-colors hover:text-primary">
+          Notes
+        </Link>
+      </h1>
       <input
         value={q ?? ""}
         onChange={(e) => navigate({ to: ".", search: (p) => ({ ...p, q: e.target.value || undefined }), replace: true })}
