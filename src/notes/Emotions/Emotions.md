@@ -1,6 +1,0 @@
-* [[Anger]]
-* [[Anxiety]]
-* [[Emotion Management]]
-* [[Topics/Emotions/Emotional Intelligence|Emotional Intelligence]]
-* [[Fear]]
-* [[Sadness]]
