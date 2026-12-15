@@ -1,3 +1,4 @@
+## Uncertainty
 ### Same as Ever by Morgan Housel
 - Author Robert Green wrote, “The need for certainty is the greatest disease the mind faces.” It is what causes us to overlook that the world is not one big spreadsheet whose outputs can be computed.
 - Attempting to distil emotional and hormonal humans into a math equation is the cause of so much frustration and surprise in the world.

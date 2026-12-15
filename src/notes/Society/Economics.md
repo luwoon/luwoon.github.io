@@ -1,3 +1,4 @@
+## Economics
 ### Freakonomics by Steven Levitt
 - Incentives are the cornerstone of modern life. And understanding them—or, often, ferreting them out—is the key to solving just about any riddle, from violent crime to sports cheating to online dating.
 - Dramatic effects often have distant, even subtle, causes. Norma McCorvey had a far greater impact on crime than did the combined forces of gun control, a strong economy, and innovative police strategies.
