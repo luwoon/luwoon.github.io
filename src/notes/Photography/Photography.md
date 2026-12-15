@@ -1,6 +1,0 @@
-* [[Composition]]
-* [[Exposure]]
-* [[Landscape Photography]]
-* [[Photography Tips]]
-* [[Portrait Photography]]
-* [[Travel Photography]]
