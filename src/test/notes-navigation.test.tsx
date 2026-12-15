@@ -44,7 +44,7 @@ describe("Two-level note navigation", () => {
     const topicNotes = notes.filter((n) => n.topic === "Photography");
     expect(topicNotes.length).toBeGreaterThan(0);
     for (const note of topicNotes) {
-      expect(await screen.findByRole("link", { name: note.title, exact: true })).toBeInTheDocument();
+      expect(await screen.findByRole("link", { name: note.title })).toBeInTheDocument();
     }
   });
 });
