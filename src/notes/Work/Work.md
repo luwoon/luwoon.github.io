@@ -1,7 +1,0 @@
-* [[Business]]
-* [[Career]]
-* [[Communication]]
-* [[Leadership]]
-* [[Storytelling]]
-* [[Team]]
-* [[Wealth]]
