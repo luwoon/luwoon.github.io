@@ -1,3 +1,4 @@
+## Internal Family Systems
 ### No Bad Parts by Richard Schwartz
 - The mono-mind paradigm has caused us to fear our parts and view them as pathological. In our attempts to control what we consider to be disturbing thoughts and emotions, we just end up fighting, ignoring, disciplining, hiding, or feeling ashamed of those impulses that keep us from doing what we want to do in our lives. And then we shame ourselves for not being able to control them.
 - We often find that the harder we try to get rid of emotions and thoughts, the stronger they become. This is because parts, like people, fight back against being shamed or exiled. And because the exiled (bingeing, raging, hypersexual, etc.) parts will seize any momentary weakness to break out again and take over, we have to constantly be on guard against any people or situations that might trigger those parts.

@@ -1,3 +1,4 @@
+## Self-Love
 ### 101 Essays That Will Change The Way You Think by Brianna Wiest
 - You teach people how to treat you. You get in life what you have the courage to ask for.
 ### Awareness by Anthony de Mello

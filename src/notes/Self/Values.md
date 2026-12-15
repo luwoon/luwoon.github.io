@@ -1,3 +1,4 @@
+## Values
 ### Think Like a Monk by Jay Shetty
 - Values make it easier for you to surround yourself with the right people, make tough career choices, use your time more wisely, and focus your attention where it matters. Without them we are swept away by distractions.
 - According to the Gita, these are the higher values and qualities: fearlessness, purity of mind, gratitude, service and charity, acceptance, performing sacrifice, deep study, austerity, straightforwardness, nonviolence, truthfulness, absence of anger, renunciation, perspective, restraint from fault finding, compassion toward all living beings, satisfaction, gentleness/kindness, integrity, determination.

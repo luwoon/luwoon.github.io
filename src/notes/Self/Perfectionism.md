@@ -1,3 +1,4 @@
+## Perfectionism
 ### A Path with Heart by Jack Kornfield
 - Liberation arises when we are "without anxiety about nonperfection." The world is not supposed to be perfect according to our ideas.
 - Learn to see with the heart, which loves, rather than the mind, which compares and defines. This is a radical way of being that takes us beyond perfection.

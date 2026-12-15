@@ -1,3 +1,4 @@
+## Being Authentic
 ### Anything You Want by Derek Sivers
 - Pay close attention to when you are being the real you and when you are trying to impress an invisible jury.
 ### Awareness by Anthony de Mello

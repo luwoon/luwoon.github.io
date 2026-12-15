@@ -1,3 +1,4 @@
+## Character
 ### As a Man Thinketh by James Allen
 - Develop in yourself the qualities you admire in others.
 - A noble character is the natural result of consistent, right thinking—the cumulative effect of dwelling on noble thoughts.

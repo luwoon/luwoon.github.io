@@ -1,3 +1,4 @@
+## Peace
 ### Don't Sweat the Small Stuff by Richard Carlson
 - Whenever we are dealing with bad news, disappointment, or a difficult person, some of us habitually react in ways that do not serve us well. We overreact, blow things out of proportion, hold on too tightly, and fixate on the negative aspects. We get irritated, annoyed, and easily bothered by things that, upon closer examination, are not really that big a deal. When we allow ourselves to get worked up about little things, we lose sight of the bigger picture, focus on the negative, and annoy people who might otherwise help us.
 - We live as if life was one great big emergency! We rush around trying to solve problems, but in reality, we are often compounding them.

@@ -1,3 +1,4 @@
+## People Pleasing
 ### Gift by Edith Eger
 - Generosity is not generous if we chronically give at the expense of ourselves, if our giving makes us a martyr or fuels our resentment.
 ### Love for Imperfect Things by Haemin Sunim

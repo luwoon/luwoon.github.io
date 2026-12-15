@@ -1,3 +1,4 @@
+## Ego
 ### Think Like a Monk by Jay Shetty
 - Our efforts to construct an impressive facade distract us from learning and growing.
 - In our desire to show ourselves and others that we know it all, we jump to conclusions, fail to listen to our friends, and miss potentially valuable new perspectives.

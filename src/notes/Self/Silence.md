@@ -1,3 +1,4 @@
+## Silence
 ### The Next Conversation by Jefferson Fisher
 - People tend to fear that silence shows weakness. In more professional environments, for instance, there is a pervasive thought that not responding immediately to questions, whether in email or in person, demonstrates a lack of knowledge or preparation. That fear drives you to prioritize immediacy, sometimes at the expense of accuracy or thoughtfulness.
 - There is a sense that silence conveys incompetence, when in reality, silence is wisdom in waiting. It is rushing your words that shows weakness. Slowing your words shows strength.

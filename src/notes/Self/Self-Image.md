@@ -1,3 +1,4 @@
+## Self-Image
 ### Psycho-Cybernetics by Maxwell Maltz
 - The self-image is the key to human personality and human behavior. Change the self-image and you change the personality and the behavior.
 - All your actions, feelings, behaviors—even your abilities—are always consistent with this self-image. In short, you will act like the sort of person you conceive yourself to be. Not only this, but you literally cannot act otherwise, in spite of all your conscious efforts or willpower.

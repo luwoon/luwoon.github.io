@@ -1,3 +1,4 @@
+## Confidence
 ### Awaken the Giant Within by Tony Robbins
 - We all will act consistently with our views of who we truly are, whether that view is accurate or not.
 ### Clear Thinking by Shane Parish
