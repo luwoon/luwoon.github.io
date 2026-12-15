@@ -14,9 +14,9 @@ export const Route = createFileRoute("/")({
   validateSearch: searchSchema,
   head: () => ({
     meta: [
-      { title: "Notes" },
+      { title: "Lu Woon's Digital Garden" },
       { name: "description", content: "A minimalist personal notes collection." },
-      { property: "og:title", content: "Notes" },
+      { property: "og:title", content: "Lu Woon's Digital Garden" },
       { property: "og:description", content: "A minimalist personal notes collection." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -63,7 +63,7 @@ function Index() {
     <main className="mx-auto max-w-3xl px-6 py-20 text-center">
       <h1>
         <Link to="/" search={{}} className="font-serif text-4xl tracking-tight text-foreground">
-          Notes
+          Lu Woon's Digital Garden
         </Link>
       </h1>
       <input

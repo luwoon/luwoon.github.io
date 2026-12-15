@@ -5,9 +5,9 @@ import { describe, expect, it } from "vitest";
 
 import { routeTree } from "@/routeTree.gen";
 
-// The "Notes" title is the way home from any drill-down screen, so clicking it
+// The site title is the way home from any drill-down screen, so clicking it
 // must land on the bare landing page with every topic filter cleared.
-describe("Notes title link", () => {
+describe("Site title link", () => {
   it("returns to the home page with no search params when clicked from a topic screen", async () => {
     const history = createMemoryHistory({ initialEntries: ["/?topic=life"] });
     const router = createRouter({
@@ -18,7 +18,7 @@ describe("Notes title link", () => {
 
     render(<RouterProvider router={router} />);
 
-    const title = await screen.findByRole("link", { name: "Notes" });
+    const title = await screen.findByRole("link", { name: "Lu Woon's Digital Garden" });
     fireEvent.click(title);
 
     await waitFor(() => expect(router.state.location.pathname).toBe("/"));

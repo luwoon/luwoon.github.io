@@ -18,11 +18,11 @@ function open(path = "/") {
 }
 
 describe("Two-level note navigation", () => {
-  it("opens all notes in a topic directly, including notes in different subfolders", async () => {
+  it("opens all notes in a topic directly", async () => {
     const router = open();
-    fireEvent.click(await screen.findByRole("link", { name: /^Programming / }));
-    await waitFor(() => expect(router.state.location.search).toEqual({ topic: "Programming" }));
-    for (const note of notes.filter((n) => n.topic === "Programming")) {
+    fireEvent.click(await screen.findByRole("link", { name: /^Photography / }));
+    await waitFor(() => expect(router.state.location.search).toEqual({ topic: "Photography" }));
+    for (const note of notes.filter((n) => n.topic === "Photography")) {
       expect(await screen.findByRole("link", { name: note.title })).toBeInTheDocument();
     }
     expect(screen.queryByRole("link", { name: /^General / })).not.toBeInTheDocument();
@@ -40,9 +40,11 @@ describe("Two-level note navigation", () => {
   });
 
   it("ignores a legacy subtopic parameter and shows the whole topic", async () => {
-    open("/?topic=Programming&sub=React");
-    const rustNote = notes.find((n) => n.topic === "Programming" && n.subtopic === "Rust");
-    if (!rustNote) throw new Error("Rust note fixture missing");
-    expect(await screen.findByRole("link", { name: rustNote.title })).toBeInTheDocument();
+    open("/?topic=Photography&sub=General");
+    const topicNotes = notes.filter((n) => n.topic === "Photography");
+    expect(topicNotes.length).toBeGreaterThan(0);
+    for (const note of topicNotes) {
+      expect(await screen.findByRole("link", { name: note.title, exact: true })).toBeInTheDocument();
+    }
   });
 });
