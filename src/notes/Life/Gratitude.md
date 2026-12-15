@@ -1,3 +1,4 @@
+## Gratitude
 ### Manifest by Roxie Najousi
 - On a day where we feel flat, low, angry, jealous, resentful or fearful, we can turn to gratitude to help us. We can take a moment to pause, to find stillness, and then to cultivate and embrace gratitude to override any low-vibe emotion we are experiencing.
 - Three categories of gratitude

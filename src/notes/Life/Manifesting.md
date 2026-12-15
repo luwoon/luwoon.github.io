@@ -1,3 +1,4 @@
+## Manifesting
 ### Manifest by Roxie Najousi
 - To visualize effectively for manifestation, you must immerse yourself in the feeling of having them. We attract what we feel.
 - You may not know what job you want, or where you would like to be living, or how you want your life to look like one year from now. If so, focus your visualizations solely on how you want to feel. For example, you may want to manifest feeling more confident in yourself, more satisfied, more passionate, more driven, more in love, more at peace. You can absolutely manifest a feeling.

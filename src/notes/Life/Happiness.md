@@ -1,3 +1,4 @@
+## Happiness
 ### Awareness by Anthony de Mello
 - Happiness is our natural state. Happiness is the natural state of little children, to whom the kingdom belongs until they have been polluted and contaminated by the stupidity of society and culture. To acquire happiness you do not have to do anything, because happiness cannot be acquired. Because we have it already.
 - Life is easy, life is delightful. It is only hard on your illusions, your ambitions, your greed, your cravings. Do you know where these things come from? From having identified with all kinds of labels!

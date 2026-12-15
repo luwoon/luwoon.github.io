@@ -1,3 +1,4 @@
+## Living
 ### Love for Imperfect Things by Haemin Sunim
 - The nice cutlery set, tea, wine, clothes, pen, quilt that you have been saving for a special occasion—use them whenever you get the chance. Special moments are not separate from our everyday lives. When you make use of something special, it makes the moment special.
 - Find happiness not in financial or business success, but by spending time with friends and loved ones. When you have achieved your professional goals, you end up setting new and higher ones, making you feel you still do not have enough. But time spent with friends brings us happiness not in the future but in the here and now.
