@@ -1,0 +1,37 @@
+### Emotional Intelligence by Daniel Goleman
+- Cohen found that the more stress in their lives, the more likely people were to catch cold.
+### Make Time by Jake Knapp and John Zeratsky
+- To achieve focus and make time for what matters, your brain needs energy, and that energy comes from taking care of your body.
+- Our hunter-gatherer bodies feel more alive outdoors.
+### The 5 Types of Wealth by Sahil Bloom
+- Physical wealth is the most entropic type of wealth, meaning it is more susceptible to natural decay, uncontrollable factors, and blind luck than other types.
+- If you have a life devoid of physical wealth, you are at the mercy of the natural physical deterioration that robs you of enjoyment, particularly in the latter half of life.
+- A lot of people put off building physical wealth thinking that they can do that after they have made it, but it just does not work that way. Any kind of wealth takes time and compounding to build.
+- A life of physical wealth is grounded in executing the daily actions—regular movement, proper nutrition and thoughtful recovery—to live a vital present and build toward your ideal imagined future.
+- Three controllable pillars of physical wealth:
+    - Movement: Daily body movement through a combination of cardiovascular exercise and resistance training; activities to promote stability and flexibility
+    - Nutrition: Consumption of primarily whole, unprocessed foods to meet major nutrient needs, supplementing as necessary to meet any micronutrient needs
+    - Recovery: High-quality, consistent sleep performance and other recovery-promoting activities
+- The first hour of your morning sets the tone for the entire day ahead. Thoughtful movement and nutrition during that window will make you feel more energized, focused, and productive and provide a sense of structure and stability in an otherwise unpredictable world.
+### The Blue Zones by Dan Buetner
+- So what’s the secret to living to age 102?” I ask. “I used to be very beautiful,” Kamada replied. “I had hair that came down to my waist. It took me a long time to realize that beauty is within. It comes from not worrying so much about your own problems. Sometimes you can best take care of yourself by taking care of others.” “Anything else?” “Eat your vegetables, have a positive outlook, be kind of people, and smile.
+- When I asked if he had ever been stressed in his life, he looked flummoxed. “Sometimes, but my wife was in charge of the house, and I was in charge of the field,” he said. “What is there to worry about in the field?” Then he added, “Mostly I have always tried to remember that when you get good things from life, enjoy them, because they will not be there forever.
+- Remember also his capacity to take a few moments each day to admire the view of the island from his pastureland perch–though he has seen the same vista nearly every day for almost 80 years. How often do our hard-pressed lives allow us to take the time to appreciate the subtle beauty around us? Sardinians have the presence of mind to savor what they have–and perhaps they are calmed by this.
+- Find a sanctuary in time. A weekly break from the rigors of daily life provides a time to focus on family, camaraderie, and nature. Adventists claims this relieves their stress, strengthens social networks, and provides consistent exercise.
+- How does slowing down help you live longer? The answer may have something to do with chronic inflammation. Inflammation is the body’s reaction to stress. That stress can come in the form of an injury, an infection, or anxiety. Small amounts of stress can be good–for fighting off disease, helping us heal, or preparing us for a traumatic event. But when we chronically trigger inflammation, our bodies can turn on themselves.
+- Over time, the negative effects of inflammation build up to create conditions in the body that may promote age-related diseases such as Alzheimer’s disease, atherosclerosis, diabetes, and cardiovascular disease. Slowing life’s pace may help keep the chronic inflammation in check, and theoretically, the related disease at bay.
+- Finding time for our spiritual side can create a space to slow down, and practices like yoga and meditation can also give the mind a respite.
+- Sardinia’s most important longevity secret lies in the unique outlook and perspective of its people. Their hardship-tempered sense of humor, which may seem caustic and persnickety to outsiders, helps them shed stress and diffuse feuds before they start.
+- Laugh with friends. Laughter reduces stress, which can lower one’s risk of cardiovascular disease.
+- Embrace an ikigai. Older Okinawans can readily articulate the reason they get up in the morning. Their purpose-imbued lives gives them clear roles of responsibility and feelings of being needed well into their 100s.
+- Successful centenarians have a strong sense of purpose. They feel needed and want to contribute to a greater good.
+- Individuals who expressed a clear goal in life–something to get up for in the morning, something that made a difference–lived longer and were sharper than those who did not.
+- One thing recommended for successful aging is to have a sense of social connectedness. Most people enjoy the company of other people, particularly other people who they feel care about them. That seems to give you a sense of well-being, whether that raises your endorphin level or lowers your cortisol level.
+- The Okinawan tradition of forming a moai provides secure social networks. These safety nets lend financial and emotional support in times of need and give all of their members the stress-shedding security of knowing that there is always someone there for them.
+- According to Dr. Luca Deiana, who has studied centenarians for more than a decade, some 95 percent of those who live to 100 in Barbagia do so because they have a daughter or granddaughter to care for them. Grandparents provide love, childcare, financial help, wisdom, expectations, and motivation to perpetuate traditions and push children to succeed.
+- Is there a connection between respecting elders and longevity? Absolutely. Seniors who live at home are more likely to get better care and remain engaged. In Sardinia, they are expected to help with childcare and contribute to the functioning of the household. They have strong self-esteem and a clear purpose. They love, and they are loved.
+- It took me a year to realize that the world was not going to come to me,” Marge said. “That is when I started volunteering again, and it was the best thing to ever happen to me. I found that when you are depressed, that’s when you do something for somebody else.
+- Enjoy the sunshine. Vitamin D, produced in the body when it is exposed on a regular basis to sunlight, promotes stronger bones and healthier bodies.
+- Vitamin D in our bodies controls key elements of the immune system, blood pressure, and cell growth, and is important for cancer regulation.
+- Without that vitamin D, we increase our risk for nearly all age-related diseases including many types of cancer, high blood pressure, diabetes and even autoimmune diseases like multiple sclerosis.
+- Insufficient vitamin D markedly accelerates heart disease in kidney patients. Without enough vitamin D, bones become brittle, key hip and leg muscles become weak, and the chance of falling and breaking bones soars.

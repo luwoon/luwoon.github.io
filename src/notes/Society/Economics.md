@@ -1,0 +1,5 @@
+### Freakonomics by Steven Levitt
+- Incentives are the cornerstone of modern life. And understanding them—or, often, ferreting them out—is the key to solving just about any riddle, from violent crime to sports cheating to online dating.
+- Dramatic effects often have distant, even subtle, causes. Norma McCorvey had a far greater impact on crime than did the combined forces of gun control, a strong economy, and innovative police strategies.
+- Knowing what to measure and how to measure it makes a complicated world much less so. If you learn to look at data in the right way, you can explain riddles that otherwise might have seemed impossible. Because there is nothing like the sheer power of numbers to scrub away layers of confusion and contradiction.
+- Economics is, at root, the study of incentives: how people get what they want, or need, especially when other people want or need the same thing. Economists love incentives. They love to dream them up and enact them, study them and tinker with them. The typical economist believes the world has not yet invented a problem that he cannot fix if given a free hand to design the proper incentive scheme.
