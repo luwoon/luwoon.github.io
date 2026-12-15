@@ -1,6 +1,0 @@
-* [[Comparison]]
-* [[Connections]]
-* [[Influence]]
-* [[Social Intelligence]]
-* [[Social Success]]
-* [[Speaking]]
