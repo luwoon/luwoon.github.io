@@ -1,3 +1,4 @@
+## Stoicism
 ### Stoicism
 - Someone who practices Stoic principles "must, whether he wills or not, necessarily be attended by constant cheerfulness and a joy that is deep and issues from deep within, since he finds delight in his own resources, and desires no joys greater than his inner joys." (From A Guide To The Good Life)
 - Periodically meditate on the events, and how, in accordance with Stoic principles, we should have responded to them. What ailment of yours have you cured today? What failing have you resisted? Where can you show improvement? Did something disrupt my tranquility? Did I experience anger? Envy? Lust? Why did the day's events upset me? Is there something I could have done to avoid getting upset? (From A Guide To The Good Life)

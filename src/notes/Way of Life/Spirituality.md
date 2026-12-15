@@ -1,3 +1,4 @@
+## Spirituality
 ### A New Earth by Eckhart Tolle
 - At the heart of the new consciousness is the transcendence of thought, the newfound ability of rising above thought, of realizing a dimension within yourself that is infinitely more vast than thought. You then no longer derive your identity, your sense of who you are, from the incessant stream of thinking that in the old consciousness you take to be yourself.
 - Awareness implies that you are conscious of being conscious.
