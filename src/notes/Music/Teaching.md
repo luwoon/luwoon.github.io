@@ -1,0 +1,167 @@
+### Great Pianists on Piano Playing by James Francis Cooke
+- Teachers should never fail to remember that their first consideration should be to make a musician. All unmusical playing is insufferable.
+- The first general rule for the teacher to observe in the practice of the beginner is to leave nothing undone to make the practice interesting and enthusiastic. The pupil should go to the keyboard alive with interest.
+- In the early stages of musical progress the pupil should be counselled to watch his own work so carefully that he may determine at home whether he works correctly or not—which passage needs repetition and which does not.
+### Learn Faster, Perform Better by Molly Gebrian
+- Step 1: The student and the teacher should gather video evidence of the bad habit in action, as well as video of the good habit, performed by either the student themself, the teacher, or another professional. They should watch these videos together to make sure the student can clearly see the difference between the old way (the bad habit) and the new way (the good habit they are trying to learn). The student should describe the differences between the two as clearly as they can.
+- Step 2: The student should perform the action the old way, doing their bad habit on purpose. They should then describe in as much detail as possible what the old habit feels like. It is critically important that they can describe clearly and concretely what it feels like because this will bring the habit back into conscious awareness. Once the student can describe the old way clearly, they need to repeat the old way several times to make sure they can do it on purpose reliably. Again, the point of this step is to bring the old way into conscious awareness.
+- Step 3: The student needs to figure out how to do the new way (the new habit they are trying to learn). Once the student can do the new way correctly, they should describe what it feels like in as much detail as possible.
+- Step 4: The student then alternates between the old way and the new way. They should do the old way and describe in detail what it feels like. Then they should do the new way and describe what that feels like. Go back and forth between the old way and the new way like this five times. Even though it can be a bit annoying, it is extremely important not to skip the step of describing what it feels like each time because the verbal descriptions are what bring the habit back into conscious awareness.
+- Step 5: Do only the new way several times (studies on this method have differing numbers of repetitions of the new way, but most do six repetitions).
+- Students who are given immediate feedback do far worse in performance tests than students who are asked to self-evaluate before receiving feedback. It seems that when students are given immediate feedback, they are not allowed to develop their own error detection abilities, and instead rely solely on the feedback of their teacher.
+- Giving specific instructions that focus on the body are fine to explain how to do something initially. However, once student starts to work on the skill, we should give feedback that encourages them to focus on the instrument itself or on the effect we want their movements to have. Drawing attention to the specific motions of their bodies will be detrimental.
+- One particularly concerning study found that giving feedback encouraging an internal focus was most detrimental early in learning, exactly when we might be most likely to focus a student’s attention on what their body should be doing. Interestingly, making analogies for how a student should use their body mitigates the detrimental effect of internal-focus instructions. When we make analogies in our teaching, the student is still focusing on the effect of the action, and the motor system is left free to coordinate the movement without interference from our conscious minds. It is not that we must avoid talking about the body at all costs. But as teachers, we need to be mindful of our language and try as much as possible to either phrase our instructions in terms of analogies, or to focus our students’ attention on the effect of their movements, rather than the movements themselves.
+- I ask students to do two things: play something from memory every single day—even if it is just a little bit of music—and figure out something by ear every single day.
+- I find that these activities, when incorporated into daily practice, vastly improve a student’s ability to play from memory. My guess is they work so well because they are promoting the development of the auditory–motor coactivation in the brain.
+- You are going to create a much stronger sense of pulse if your whole body, or at least your vestibular system, is involved. One of the best ways I have found to improve sense of pulse is to have students walk in place to the beat while they are playing. This is significantly better than tapping your foot (or even conducting). If you sit when you play (like cellists or keyboardists), swaying back and forth in time is a decent replacement for walking because you still get the vestibular involvement.
+- Once a student can confidently walk and play at the same time, I encourage them to walk musically: deeper steps on strong beats, more shallow steps on weak beats. I tell them I should be able to tell the meter and character of the music just by watching how they step.
+### Learning Sequences in Music by Edwin Gordon
+- Just as words are the smallest units of meaning in language—understood by young children long before they understand phrases, sentences, poems, or stories—tonal patterns and rhythm patterns are the smallest units of meaning in music. They are assimilated first. Learning to listen to and identify patterns in music prepares students to listen to and perform extended music literature with understanding rather than to cope by imitating or memorizing mechanically without music meaning.
+- Audiation is the process of assimilating and comprehending (not simply rehearsing) music momentarily heard performed or heard sometime in the past. We also audiate when we assimilate and comprehend in our minds music we may or may not have heard but are reading in notation or composing or improvising.
+- You are engaging in notational audiation if you give meaning to what you see in music notation before you perform it, before someone else performs it, or as you write it.
+- All capable musicians anticipate and predict in audiation what they expect to hear, perform, improvise, and create before they actually engage in listening, performing, improvising, and composing.
+- Members of an audience who are not audiating usually do not know when a piece of unfamiliar or even familiar music is nearing its end.
+- Notation and music theory are often taught to students as substitutes for audiation. Some teachers never think about audiation and those who do may not know how to teach it.
+- Most students and probably most musicians memorize music without audiating contextually. How many persons do you know who can play a melody on an instrument but are unable to sing what they played; to play a variation of the original melody; to play the melody with alternate fingerings; or to demonstrate with body movement phrases of the melody? If they cannot do these things they are not audiating what they have performed. It is as if they were reciting words they had memorized without ascribing meaning to them.
+- Audiation is primarily five dimensional. It involves audiating tonality and keyality, tonal patterns moving in linear space toward and away from one or more tonal centers, meter, rhythm patterns moving in circular space as they relate to number and grouping of underlying macrobeats, and tempo. Tonal patterns and rhythm patterns are audiated in inexact time. Other dimensions audiated are tone quality, chord progressions, form, style, expression, and instrumentation.
+- Stages of audiation:
+  - Stage 1: momentary retention
+  - Stage 2: imitating and audiating tonal patterns and rhythm patterns and recognizing and identifying a tonal center and macrobeats
+  - Stage 3: establishing objective or subjective tonality and meter
+  - Stage 4: retaining in audiation tonal patterns and rhythm patterns that have been organized
+  - Stage 5: recalling tonal patterns and rhythm patterns organized and audiated in other music
+  - Stage 6: anticipating and predicting tonal patterns and rhythm patterns
+- A baby's potential to learn is never higher than at the moment of birth. It is further believed a baby's potential to learn begins at conception and decreases in a continuous manner thereafter. The younger a child is, the greater possibility developmental music aptitude can be raised back near its birth level.
+- Music achievement is enhanced when children in music babble who are being given formal instruction in music are allowed and persuaded to explore many pitch sounds in various ranges and voice qualities and many body movements at various tempos before they are expected to use sounds and movements characteristic of music they hear around them. If very young children are taught to imitate words rather than to think with words, once they begin to speak they will become limited in expressing their thoughts. Similarly, if very young children are taught to imitate tonal patterns and rhythm patterns rather than audiate them, once they begin to sing, chant, and move, they will become limited in creating and improvising music.
+- Children are in the developmental music aptitude stage from birth to approximately age nine and in the stabilized music aptitude stage from approximately age nine onward. It is essential children receive highest quality informal music guidance and formal music instruction when in the developmental music aptitude stage because not only will their immediate level of achievement increase, their overall level of music aptitude, their lifetime potential for music achievement, will increase. Moreover, the younger children are, the more quickly they may profit from that kind of music environment.
+- Young children are encouraged to participate in singing-like activities as soon as possible.
+- Suppose a teacher wants to teach a group of students not only to read words but to understand what they are reading. It would seem ridiculous to teach rules of grammar to try to teach those skills if students had not already learned to listen to and speak the language with understanding. Logic tells us it is equally absurd to teach rules of music theory to try to teach students to read music notation if they have not yet learned to listen to and perform music with understanding. Yet, this is exactly what many professors and music teachers attempt.
+- Students will not learn to read and write music notation with music meaning if they are taught to name and define symbols before they are taught how to audiate contextually tonal patterns and rhythm patterns those symbols represent. Moreover, they will have little interest in attempting to do so.
+- When students become aware of what they know at one level of learning, however, it may be expected they will become motivated to attain a higher level of learning.
+- It is important rhythm patterns be taught with vocal inflections that give rise to a sense of style and expression similar to that in speech.
+- It is also of extreme importance a deep breath be taken by the teacher and students before a tonal pattern or rhythm pattern is performed.
+- To create and improvise, one must have something to say.
+- The larger students' vocabularies and the more varied music they have heard in terms of style, expression, and harmonic progressions, the better able they will be to choose appropriate tonal patterns and rhythm patterns from their "audiation dictionaries" that will contribute to artistry of music they are create or improvising.
+- Young children are more adept at imitation learning than conceptual (inference) learning whereas the reverse is true for older students. Younger students learn skills involving physical coordination, such as instrumental technique, more slowly and audiation skills more quickly than older students. Thus, these is no correct chronological age at which students should begin studying a music instrument. The younger students are, however, when they begin to play an instrument, the better they develop technique and audiation. Ultimately, they learn more.
+- Students do not necessarily demonstrate progress in tonguing and bowing when they are initially learning to perform rhythm patterns on their instruments. Strange as it may seem, they develop those necessary techniques as their audiation skills develop. Most technical problems are caused by audiation problems. When students are able to audiate what they are playing and anticipate what they are to play next, technical problems tend to diminish and even vanish.
+- Deficiency in sight-reading is really a lack of audiation skill, not necessarily a deficit in instrumental skill. If students cannot read with fluency even though they are able to define notes, they are not reading musically because they do not audiate what notes represent.
+- One way to motivate beginning instrumental students, and at the same time make them and their parents less anxious about not immediately having lesson books with printed notation, is to bridge from verbal association to creativity/improvisation in instrumental activities as well as in learning sequence activities as soon as possible. Students will be overjoying and parents impressed when students create and improvise instrumentally. Of course, this requires students have ability to audiate tonal patterns with tonal syllables and rhythm patterns with rhythm syllables so their musical mind can inform their body what is being audiated and how it may be articulated on an instrument.
+### Menahem Pressler by William Brown
+- Pressler points out that he always takes on some students who he realizes will not be the best players but who might make good teachers. "I look for character, the attitude," which he describes as "a sense of inner discipline, a force that will help the student succeed. You have to come with everything, with the love for it, with the desire to really devote your life to it." He says he looks for coordination, to see that the hands are good. "And I look for intelligence, so that I know they will understand what I have to say to them.
+- Pressler's chief means of helping his students achieve memory security is by making the music become vivid in their minds. His images, colours, and phrasings provide a sense of security and control that usually results in a confident performance. Pressler encourages his students to memorize music by sections and to play separate hands by memory and analyze the areas that make one section different from another.
+### The Art of Piano Playing by Heinrich Neuhaus
+- Work on the artistic image should begin at the very first stage of learning the piano and note reading.
+- The child should be made, at the earliest stage possible, to play a sad melody sadly, a gay melody gaily, a solemn melody solemnly, etc. and should make his musical and artistic intention completely clear.
+- That means developing his ear, giving him a broad knowledge of musical literature; it means making him memorize music by reading the score without touching the piano, in order to develop his imagination and his ear; teaching him from childhood to distinguish the form, the thematic material and the harmonic and polyphonic structure of the composition he is performing. It means using every means to arouse his professional ambition; developing his imagination by the use of apt metaphor, poetic similes, by analogy with natural phenomena or events in life, particularly spiritual, emotional life. It means using every means to develop in him a love of other forms of art, particularly poetry, paining and architecture.
+- The pupil should study a piano composition in detail, taking the composition apart to see its component elements, the harmonic structure, the polyphonic structure; taking separately the main elements—for instance, the accompaniment, the transition to the second subject or to the recapitulation or code, in other words on the main landmarks of the formal structure, etc. Working in this way, the pupil discovers amazing things; there stands revealed to him a beauty not recognised at first but which abounds in the works of great composers.
+- It is essential to set the pupil very clear aims and tasks and not to depart from them until they are fully met.
+- I consider that one of the main tasks of a teacher is to ensure as quickly and as thoroughly as possible that he is no longer necessary to the pupil, in other words to inculcate in the pupil that independent thinking, that method of work, that knowledge of self and ability to reach his goal which we term maturity, the threshold beyond which begins mastery.
+### The Independent Piano Teacher's Studio Handbook by Beth Gigante Klingenstein
+- Teachers can build students' confidence in their performance ability by teaching them to focus on musical issues. By focusing on musical elements such as dynamics, phrasing, articulations, and rubato, students will be less likely to worry about note accuracy or memory slips.
+- Gestures often strengthen a message, but nervous gestures, such as fiddling with hair or biting nails, undermine the image a teacher wishes to project.
+- Gestures such as crossing arms over one's chest during a lesson send a hostile message, even if the words are friendly.
+- Speaking to a student or parent without making eye contact produces any number of negative reactions. It might appear that we are distracted, shy, embarrassed, lacking in confidence, untrustworthy, or uncaring. Looking directly into someone's eyes helps us to be perceived as honest, sincere, and confident.
+- Positive posture: Sitting up straight and leaning forward a bit shows that we are engaged in the lesson, giving the student our full attention.
+- In addition to being aware of one's own body language, a teacher must also be able to interpret body language in the student. Being aware of nonverbal cues allows the teacher to be more receptive to a student's feelings during the lesson.
+- If the tone of one's voice is inconsistent with the message, people will often respond more strongly to the tone of voice and believe the message less.
+- Teachers are far more likely to be heard, understood, and appreciated by pausing occasionally and varying vocal tone as well as the pace of their speech.
+- Effective piano teachers are good listeners.
+- They provide their students with a safe environment. This means that they make sure that the studio space both inside and out is safe, that the emotional space is safe, and that the child's physical space is safe.
+- They are not satisfied with what they already know. New teachers realize there is much more to learn, and experienced teachers recognize that the world of piano teaching is constantly changing and evolving. The most skilled performer and the most experienced teacher can still grow musically and professionally. Ethical teachers honour their obligation to pursue continual growth.
+- Continual commitment to musical, pedagogical, and professional growth is a key ingredient to success in the studio.
+- Teachers are responsible for keeping their teaching fresh and innovative, for their own benefit as well as that of their students. If the studio atmosphere is lacking in energy or inspiration, any sense of boredom, stress, or exhaustion felt by the teacher will inevitably affect the students as well.
+- Each semester, this teacher's students are enthusiastic about the board game, and although their only reward is completing the game, the students eagerly anticipate arriving on the last space. With this one creative and motivational tool, this teacher has incorporated fun into her studio while enabling her students to learn far more than they would if she just told them about Romantic music.
+- There are several helpful questions teachers should ask when reviewing a method:
+  - When does the student begin reading notes on the staff?
+  - When do the pieces move out of a five-finger position?
+  - Does the method allow the student to explore the complete range of the piano?
+  - How much fingering is indicated in the score?
+  - Is there adequate reinforcement of new concepts?
+  - What is the rate of progression?
+  - Are the pieces varied in style?
+  - Are the pieces harmonically interesting?
+  - When and how clearly are musical concepts introduced? (Dynamics, tempo markings, phrasing, articulations, pedalling, harmony, form)
+  - How much theory is presented?
+  - Are transposition, harmonization, or composition introduced?
+  - Is ear-training included?
+  - Are duets included in the book and, if so, what is the quality of the duet parts?
+  - Does the book look daunting because of too much information on a page?
+  - Is the method better suited for certain age groups?
+- Visual learners respond well to facial expressions and body movement, benefit from taking notes, and learn well from written material. Piano students who are visual learners may read music well and like to use workbooks.
+- Aural learners respond well when explanations are given verbally. Paino students who are aural learners like to hear their pieces performed, and respond well to recordings and aural demonstrations. They prefer to play by ear rather than read music.
+- Hands-on approaches work well and physical activities provide a good learning tool for kinaesthetic learners.
+- The teacher who micromanages a student's piano study—whose students play beautifully only after she has corrected every note, demonstrated every rhythm, marked every fingering, and specified how to play the dynamics and phrasing—has succeeded at showing but not teaching. By pointing out every detail in each week's lesson, a role of perpetual dependence and neediness develops.
+- In order for students to be independent, teachers must ensure effective learning will occur by first teaching productive practice habits.
+- An initial discovery phase that takes place before practicing begins allows the student to benefit from a pre-practice analysis of the new piece. The student may use this phase to identify and explore important areas of musical content, including:
+  - Historical elements such as time period
+  - The form of the piece
+  - The basic tonal structure of the piece
+  - Patterns in the music: rhythmic, melodic, and harmonic
+  - Technical challenges and fingering
+  - Musical elements such as phrasing, pedalling, articulations, and dynamics
+- During the discovery phase, the student shares her understanding of the job ahead with the teacher. This phase also provides the teacher the opportunity to discuss the musical and technical challenges facing the students.
+- The student should always sight-play the piece herself before the teacher plays it, or before listening to a recording. This allows the student to make independent discoveries about details of the piece without relying too heavily on listening to someone else's performance of it.
+- Sight-playing a new piece before hearing it reinforces the student's reading skills and encourages her to become an independent learner of music.
+- Recording practice sessions provide students with a strong assessment tool. As students listen to the recording, questions can help assess the effectiveness of the practice session.
+- How do the dynamics sound?
+- Do phrases have a musical shape and direction?
+- Is the tempo well-suited to the piece?
+- Are balance and voicing effective?
+- Is the pedal used appropriately?
+- Are articulations produced consistently and in a stylistic manner?
+- Setting a specific goal and then achieving that goal gives the student a sense of accomplishment. Rather than focusing on the enormity of a long piece and all the pages yet to come, the student should focus on one attainable goal at a time.
+- Advantages of hands-alone practice: Students focus more on the exact details of each hand. Special attention can be given to the technique required of each hand.
+- Disadvantages of hands-alone practice: Students must use three steps rather than one to learn the piece. It does not aid sight-playing and reading fluency.
+- Advantages of hands-together practice: Students are more likely to understand the musical content as a whole, and are more comfortable with the interaction of the hands right from the start.
+- The teacher must impress upon the student the value of practicing new material at a slow tempo. Accuracy is expected and cannot be achieved when learning the material at a too-fast tempo. Slow practice gives the student the opportunity to notice the details of the music and to play with precision right from the start.
+- Fingers cannot be floppy or flat, and need a firm distal joint (the joint closest to the fingertip).
+- Students need to be reminded to relax, lower the shoulders, and keep the face and neck area relaxed. Relaxation and stretching exercises provide a good prelude to practice.
+- One problem younger students often have is playing with their elbows glued to their sides. This closeness of the elbows to the body acts as an inhibitor of motion and fluidness.
+- Too many students push hard of the keys rather than use natural weight to produce a rich, full sound. The weight of the arm, along with upper body weight, provides a sufficiently full sound.
+- During scale and arpeggio practice, students have the opportunity to work on their physical approach to the keyboard, including finger motion, wrist rotation, posture, and the use of the arm, without being distracted by complicated notes or rhythms. Scale and arpeggios also assist with the following:
+  - The ability to perform with steadiness
+  - An increased dynamic range
+  - Greater facility with the left hand
+  - Ease with fast tempi
+  - Improved strength at the keyboard
+  - Increased finger independence
+  - Improved evenness of tone
+  - A broader use of articulations
+  - Standardised fingerings when such passages occur within repertoire
+  - Familiarity with key signatures and comfort playing in all keys
+- Reinforcing pattern recognition with sight-singing as well as sight-playing, strengthens students' ability to internalize the music as they read.
+- The student needs additional training on forward eye motion. By taking a book and covering the measure a student is playing, she will be forced to look to the next measure and keep her eyes ahead of her hands.
+- Teach students about the major periods of music and the stylistic qualities of each, including approaches to articulations, dynamics, pedaling, and rhythmic interpretation.
+- Discuss individual composers, their approaches to composition, and the impact this information has on stylistic playing.
+- Have students listen to several recordings of the same work and compare the stylistic interpretations of each performance.
+- Baroque:
+  - Baroque music reflects the highly ornamented, extravagant style displayed in the art and architecture of the time. Music often portrayed a generalized emotion or "affection", such as joy.
+  - Chromaticism was often used to express intensity in the music.
+  - Students can be encouraged to add their own ornaments within the music as well, a common Baroque practice.
+  - Detached notes are not as short as a modern day staccato, but often are more of a portato touch. Slight emphasis at the start of short phrases, lifting at the ends, and a variety of detached notes add to the rhythmic pulsing of the musical line.
+- Romantic:
+  - Students need to understand why to use the pedal (richness of tone, legato, blending, dynamic emphasis), and not overuse or misuse it.
+- Understanding theory helps to interpret pieces. Those who recognize a modulation or unusual chord progression may be influenced to use dynamics or rubato differently than those who are unaware of the musical content of the piece.
+- Memorization is improved when chords, harmonic progressions, melodic patterns, key changes, etc. can be identified.
+- Sight-playing ability improves dramatically with a more complete understanding of musical patterns and a more highly developed vocabulary of intervals, chords, cadences, and form.
+### The Little Book of Talent by Daniel Coyle
+- Becoming a better teacher or coach:
+  - Use the first few seconds to connect on an emotional level. Effective teaching is built on trust. There are lots of tools to connect on an emotional level—eye contact, body language, empathy, and humour being some of the most effective—but whatever you use, make sure you prioritize that connection above all else. Before you can teach, you have to show that you care.
+  - Avoid giving long speeches. Instead, deliver useful information in small, vivid chunks.
+  - Use concrete and specific language.
+  - Use scorecards to motivate and orient your learners
+- Picking a high-quality teacher or coach:
+  - Avoid one who focuses his efforts on keeping you comfortable and happy, on making things go smoothly, with a minimum of effort. This is the kind of person who covers a lot of material in a short time, smiles a lot, and says things like, "Do not worry, no problem, we can take care of that later.
+  - Look for someone who watches you closely. He is interested in figuring you out—what you want, where you are coming form, what motivates you.
+  - Look for someone who is action-oriented. She often will not want to spend a lot of time chatting—instead, she will want to jump into a few activities immediately, so she can get a feel for you and vice versa.
+  - Look for someone who is honest, sometimes unnervingly so. He will tell you the truth about your performance in clear language.
+- Great teachers will often spend entire practice sessions on one seemingly small fundamental. This reflects their understanding of a vital reality: These fundamentals are the core of your skills.
+- Teaching takes time to grow. Great teachers are first and foremost learners, who improve their skills with each passing year.
+### The Perfect Wrong Note by William Westney
+- Teaching that tells the student exactly what to do and how to do it is not teaching at all.
+- Matthay expressed how futile lessons can be when a student remains passive. The student should be encouraged to think independently.
+- You must act like a good conductor at rehearsal, you must explain to your pupil the most intimate details of structure and feeling, so that he may be musically able to see and feel rightly and therefore play rightly.
+- The lesson is not a weekly examination. Students should not have to prove their basic worth at each lesson. I have found it extremely helpful to say clearly, "I sense your natural musicality; you don't have to demonstrate that to me every week." I can see the relief in my students' eyes, which tells me how important it was for them to hear those words from me. Once they hear that basic acceptance, students find it much easier to relax ad experiment. People need to feel understood and valued in order to learn.
+- Teachers should make sure that students do not get ahead of themselves. Do not be willing to listen to half-baked, forced, tentative attempts to play the whole thing every week. With a new piece, as a rule of thumb, let at least three weeks of taken-apart "process" lessons go by before agreeing to give the machine a test run.
+### The Pianist's Bench by Boris Berman
+- The student should always be aware of the musical reason behind the teacher’s demands.

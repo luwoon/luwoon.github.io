@@ -1,0 +1,3 @@
+### Gift by Edith Eger
+- But a feeling is only a feeling. There is no right or wrong. There is just my feeling and yours. We are wiser not to try to reason others out of their feelings, or try to cheer them up. It is better to allow their feelings and keep them company, to say, "Tell me more.
+- To be empathetic and supportive, do not take on other people's inner life as if it is your own. That is just another way of robbing others of their experience—and of keeping them stuck. I like to remind my patients: the opposite of depression is expression. What comes out of you does not make you sick; what stays in there does.

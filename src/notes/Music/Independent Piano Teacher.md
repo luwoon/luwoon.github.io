@@ -1,0 +1,80 @@
+### The Independent Piano Teacher's Studio Handbook by Beth Gigante Klingenstein
+- Teachers who present themselves in a professional manner employ strong organizational skills, set up a well-planned studio space, prepare lessons carefully, dress appropriately, use confident body language, and develop and maintain professional studio documents.
+- Along with a kind and nurturing attitude, teachers need to maintain high teaching standards. Accepting mediocrity in students by not wishing to be hard on them will ultimately result in mediocrity in the studio. Successful teachers know how to balance kindness and high standards.
+- Successful piano teachers are committed to continual development in all areas of pedagogy. Professional teachers do not teach the same way year after year, but, rather, continually seek to invigorate lessons through new teaching tools, repertoire, programs, and pedagogical approaches.
+- Teachers who are in control of their studios set and enforce workable policies and establish rates that reflect their worth, thus commanding respect in every aspect of their studio's operation. To avoid feeling victimized and frustrated, professional teachers establish policies that ensure prompt payment and prevent missed lessons.
+- The studio policy statement should contain all the information needed for parents and students regarding teaching and administrative concerns within the studio.
+- At the beginning of each school year, the policy statement should be updated and agreed to by the parent's signature on the annual registration form.
+- The following are some following topics to consider:
+  - Tuition
+  - Services offered
+  - Payment amount and schedule
+  - Book and activity deposit
+  - Calendar listing important studio dates
+  - Make-up policy
+  - Swap list information
+  - Recital and performance opportunities offered through the studio
+  - Information about group lessons, theory classes, etc.
+  - References for theory, music history, or pedagogy websites, or recommended music-writing and theory software
+  - Practice expectations
+  - Importance and use of the studio assignment notebook
+  - Parental involvement
+  - Advice for purchasing a metronome and keeping the student's home instrument maintained and in tune
+  - Times when calls may be made to the studio
+  - Proper grooming for lessons (fingernails trimmed, hands clean, etc.)
+- Each year a studio calendar should be compiled, listing the first and last dates of the teaching year, as well as dates when lessons will not be given.
+- Registration forms should be updated annually, and should be submitted by all students—new and returning—to reflect changes in student contact information, available lesson days and times, etc. Typical registration form can include the following items:
+  - Student's name
+  - Date of birth (excluding adult students)
+  - Home address
+  - Names of parents or guardians
+  - Daytime, evening, and cell phone numbers
+  - E-mail addresses
+  - Any personal or confidential circumstances of which the teacher should be aware such as special needs or health concerns
+  - Length and type of lesson preferred, with tuition cost listed for each choice
+  - A statement to be signed indicating that the parent, guardian, or adult student has read and agreed to all the terms in the Registration Form and the Studio Policy Statement
+- Teachers must track student lesson attendance records.
+- A teacher can create her own studio assignment notebook to address the needs of her particular studio. The following are items that might be included:
+  - An appealing personalized cover with the studio name and logo, the year, and a place to write the student's name
+  - Studio contact information
+  - A copy of important documents such as the studio policy statement, a summary of practice expectations, practice tips, guidelines for an effective practice regiment, and the current year's studio calendar
+  - Customized weekly practice pages with space for assignments as well as notes to parents
+  - Pages tracking music history assignments/completed repertoire/memorized repertoire
+  - Pages for additional technique or theory information, such as scale and arpeggio fingerings and practice regiments, circle of fifths, cadence patterns, and chord spellings
+  - Selected definitions of commonly used musical terms
+- The teacher must be able to sit or walk far enough away from the student to avoid the appearance of hovering.
+- Parents often decide to buy an inexpensive instrument first, planning to upgrade if their child does well with lessons. These parents do not understand that an instrument with a poor tone quality or difficult touch inhibits their child's progress, especially if the piano is not properly maintained.
+- Tuition will be adjusted annually." If teachers do not increase their rates annually, what they will experience is a pay cut because, as the cost of living increases, actual earnings decrease.
+- What do I want my students and their parents to know about me?
+- What is special about my approach to music?
+- What is special about my musical background?
+- How can I present my studio as a unique center of learning?
+- The following are some areas of information that can be included on a web page:
+  - Studio contact information
+  - Links to registration forms, policy statements, and payment schedules
+  - Link to the studio newsletter
+  - The teacher's biography
+  - A brief history of the studio
+  - Links to educational sites
+- All teachers need to protect themselves with liability insurance.
+- One way to protect against false accusations of misconduct is to have a parent or guardian sit in on all lessons. Another way is to tape all lessons. If a digital camera is used, recorded lessons can be stored on small digital tapes or transferred to DVD for easy storage.
+- Before signing on new students, it is important for the teacher to meet with the prospective students and parents so all parties can decide whether the teaching situation meets their individual needs and expectations.
+- During the first phone inquiry regarding lessons, a teacher should gather basic information about the student, such as name, age, grade in school, beginner or transfer student, and years of prior lessons. The teacher might also ask why the student will be taking lessons.
+- The first part of interview is meant as a time to hear the student play (or in the case of beginners, observe how they respond to suggestions). This part of the interview also allows the teacher to hear the student's thoughts first, without having anything filtered through the adult's perspective.
+- When a student is new to piano, the initial interview should help the teacher put the student at ease while checking for basic responses and skills. The teacher might begin with general questions about school, hobbies, extra-curricular activities, and favourite types of music. An interview form is a valuable guide for asking and recording answers for future reference.
+- When the student is a beginner, the teacher should check the student's coordination, basic aural and rhythm skills, and the ability to listen or follow instructions.
+- The teacher should ask the student himself why he wants to take lessons.
+- For transfer students, the interview can continue with questions concerning music theory and history to measure the student's understanding of the pieces just played. This process should begin with easy questions so that the student feels comfortable. The following questions are examples of what may be asked:
+- What is the key of this piece?
+- What does the time signature mean?
+- Do you know what period of music this is from?
+- Next, ear-training and rhythm can be tested by asking the student to sing back a melody or clap back a rhythm. Reading abilities may be tested by asking the student to sight-play a duet with the teacher.
+- Once the student and teacher complete the first portion of the interview, attention is turned to the adults. Now the teacher can give the parents the opportunity to ask any questions concerning what they have observed. During this discussion, the teacher can outline her teaching philosophy, as well as her personal goals, such as creating a friendly and supportive environment in the studio while having high expectations for students.
+- This is also a time for the teacher to observe the parents. Do the adults seem flexible or rigid? Do they seem supportive of their child? How do they perceive piano study?
+- At this point, the teacher should specify her practice expectations. Parents and students need to have a clear understanding of what these expectations are before lessons begin.
+- What was the nature of the problem with the last teacher if the student is transferring from a local teacher?
+- To avoid schedule disruptions and lost income, we need to let parents know that we do not allow unlimited make-up lessons, nor are we responsible for the consequences of missed lessons.
+- Without a make-up policy, parents will take advantage of a teacher's generosity. Miscommunication could result in disputes harmful to the parent-teacher relationship. Uncompensated missed lessons will affect the teacher's income.
+- A better option than providing make-ups for all conflicts is to ask interested parents, guardians, or adult students to sign an agreement to be on a swap list.
+- When the number of make-up lessons owed to students becomes overwhelming, a teacher can select from a number of creative options to solve the problem, including group make-up lesson.
+- Each student is allowed one make-up lesson per term for sudden extreme weather conditions or for illness with 24-hours notice. For other conflicts, please use the swap list.

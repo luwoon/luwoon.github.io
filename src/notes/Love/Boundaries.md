@@ -1,0 +1,65 @@
+### Set Boundaries, Find Peace by Nedra Tawwab
+- The root of self-care is setting boundaries: it is saying no to something in order to say yes to your own emotional, physical, and mental well-being.
+- Boundaries are not walls. Walls are an unhealthy way of protecting yourself, as they are rigid and indiscriminate. Your boundaries are made on a case-by-case basis. When you build walls, you keep everyone out, not just abusive individuals.
+- Intellectual boundaries refer to your thoughts and ideas. You are free to have an opinion about anything you want. And when you express your opinion, your words should not be dismissed, belittled, or ridiculed.
+- Boundaries to consider:
+  - I say no to things I do not like.
+  - I say no to things that do not contribute to my growth.
+  - I say no to things that rob me of valuable time.
+  - I spend time around healthy people.
+  - I forgive myself when I make a mistake.
+  - I actively cultivate the best version of myself.
+  - I make tough decisions because they are healthy for me.
+  - I create space for activities that bring me joy.
+- When someone implements a boundary, it is to help them feel safe, happy, and secure in the relationship. These limits are not to be taken personally.
+- Set your boundaries, knowing that you are improving your life, not harming others.
+- It is not my job to save people. It is not my job to fix people. I can help people, but I cannot fix them.
+- Healthy people appreciate honesty and do not abandon us if we say no.
+- When you find yourself ruminating about someone else's issues, stop and remind yourself that the issues are not yours.
+- Reasons people do not respect your boundaries:
+  - You do not take yourself seriously.
+  - You do not hold people accountable.
+  - You apologize for setting boundaries.
+  - You allow too much flexibility.
+  - You speak in uncertain terms.
+  - You have not verbalized your boundaries.
+  - You assume that stating your boundaries once is enough.
+  - You assume that people will figure out what you want and need based on how you act when they violate a boundary.
+- To handle rationalizing or questioning reactions, be careful not to explain yourself and keep your response short. Saying too much will put you in a back-and-forth negotiation.
+- In healthy relationships, my desires will be acknowledged and accepted.
+- After I set limits, people will remain in a relationship with me.
+- I was scared. I did not want to make anyone mad. I feared that standing up for myself would cost me my relationships. All the while, the personal cost was much higher.
+- This is counterdependency:
+  - Difficulty being vulnerable
+  - Inability to ask for help
+  - Discomfort accepting help from others
+  - Preference for doing things yourself
+  - Fearful of being close to others
+  - Emotional distance
+- Boundaries for counterdependency:
+  - Practice sharing details of your life with others
+  - Tell people how they make you feel
+  - Ask for help
+  - Accept help if someone offers
+- Here is a reminder for adults who experienced emotional neglect in childhood: It was never your job to figure things out without emotional support.
+### The Gifts of Imperfection by Brene Brown
+- The most committed compassion practitioners are also the most boundary-conscious people.
+- We can be compassionate and accepting while setting boundaries and holding people accountable for their behaviors. We can confront someone about their behavior, or fire someone, or fail a student, or discipline a child without berating them or putting them down.
+- When I let go of trying to be everything to everyone, I had much more time, attention, love, and connection for the important people in my life.
+### The Let Them Theory by Mel Robbins
+- The reality is adults are as emotional as children, and it is not your responsibility to manage someone else’s reactions.
+- Their inability to process normal human emotions like sadness, insecurity, disappointment, anger, fear, and rejection is not your fault. It is not your problem to solve.
+- You begin to understand that most people simply do not have the tools to handle their emotions maturely. The truth is that no one has been taught to do this.
+- Your responsibility is to protect yourself.
+- Hold yourself to a higher standard and stop allowing this type of emotionally immature behaviour to be your responsibility to manage.
+### The Mountain Is You by Brianna Wiest
+- The most precious, important thing that you have in your life is your energy. What you give it to each day is what you will create more and more of in your life. What you give your time to is what will define your existence.
+- If you are left out, subtly insulted, mindlessly forgotten about, or easily disregarded, you are doing yourself an incredible disservice by continuing to offer your energy and life to them.
+- Stop giving your love to those who are not ready to love you. Stop showing up for people who are indifferent about your presence.
+### The Next Conversation by Jefferson Fisher
+- To start building your confidence through saying no to simple invitations and social offers, try these steps:
+  - Say no.
+  - Show gratitude. "Thank you for inviting/including/thinking of me." "That is so kind of you/that means a lot." "I appreciate you asking me." "I am flattered/honoured.
+  - Show kindness. "Sounds like a wonderful time!" "Hope it goes well!/I know it will be great!" "I have heard good things about..." "Hope you are doing well!
+- I do not respond to disrespect. I will not allow others to tell me or decide how I feel. I do not engage in conversations when I am not ready. I do not dismiss my intuition as irrelevant. I will not compromise my peace for the sake of appeasement. I do not participate in gossip or character assassination.
+- People who criticize your boundaries are simply reacting to a loss of privilege.
