@@ -1,3 +1,4 @@
+## Helping Others
 ### How to Make Your Brain Your Best Friend by Rachel Barr
 - Research shows that people who perform random acts of kindness usually underestimate just how much those gestures are appreciated by the recipient. We tend to appraise our acts of kindness by calculating the practical value of whatever it is we are providing, like a few comforting words, an alcohol wipe, and a bandage. Whereas our recipients factor something else into the equation: warmth.
 - Most of us do not reach the lofty heights of world-changing activism or groundbreaking discoveries. Instead, we deposit a smattering of mattering through small daily actions. You can assert your significance through simple gestures, like sharing a few kind words with a stranger, or through more impactful efforts, like supporting a friend through bereavement. The key ingredient is warmth.

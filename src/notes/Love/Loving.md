@@ -1,3 +1,4 @@
+## Loving
 ### A Path with Heart by Jack Kornfield
 - The things that matter most in our lives are the moments when we touch one another, when we are there in the most attentive or caring way. This simple and profound intimacy is the love that we all long for.
 - Yet when I really listened, not one truly evil person could I find, only those who are misguided. Their actions always came from fear, delusion, and misunderstanding.

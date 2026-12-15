@@ -1,3 +1,4 @@
+## Parenting
 ### 101 Essays That Will Change The Way You Think by Brianna Wiest
 - The way we talk to our children becomes their inner voice.
 ### Freakonomics by Steven Levitt

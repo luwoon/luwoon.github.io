@@ -1,3 +1,4 @@
+## Listening
 ### You're Not Listening by Kate Murphy
 - A lot of listening has to do with how you respond—the degree to which you elicit clear expression of another person's thoughts and, in the process, crystallize your own.
 - To listen poorly, selectively, or not at all is to limit your understanding of the world and deprive yourself of becoming the best you can be.

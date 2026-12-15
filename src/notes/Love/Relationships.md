@@ -1,3 +1,4 @@
+## Relationships
 ### Beyond Belief by Martha Beck
 - Harmony in relationships stems from developing the capacity to shift perspectives, allowing us to choose to see what best serves connection and understanding at any given moment.
 - Changing how we think about others changes how we see them, how we behave toward them, and ultimately the quality of our relationships with them.

@@ -1,3 +1,4 @@
+## Boundaries
 ### Set Boundaries, Find Peace by Nedra Tawwab
 - The root of self-care is setting boundaries: it is saying no to something in order to say yes to your own emotional, physical, and mental well-being.
 - Boundaries are not walls. Walls are an unhealthy way of protecting yourself, as they are rigid and indiscriminate. Your boundaries are made on a case-by-case basis. When you build walls, you keep everyone out, not just abusive individuals.

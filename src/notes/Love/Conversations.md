@@ -1,3 +1,4 @@
+## Conversations
 ### Becoming Bulletproof by Evy Poumpouras
 - You should always have important or sensitive conversations with employees or colleagues in a way that preserves people’s dignity. Making them feel shamed or publicly humiliated will not help them in any way.
 - To become a dealer of words, understand that the words you choose are not about you. They are about the person who hears them.

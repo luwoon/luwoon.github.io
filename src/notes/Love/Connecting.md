@@ -1,3 +1,4 @@
+## Connecting
 ### 101 Essays That Will Change The Way You Think by Brianna Wiest
 - To validate someone else's feelings is to accept that they feel the way they do without trying to use logic to dismiss or deny or change their minds.
 ### Daring Greatly by Brene Brown

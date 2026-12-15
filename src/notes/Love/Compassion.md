@@ -1,3 +1,4 @@
+## Compassion
 ### A Path with Heart by Jack Kornfield
 - Pity feels sorry for "that poor person over there," as if he were somehow different from us, whereas true compassion is the resonance of our heart with the suffering of another. "Yes, I too, together with you, share in the sorrows of life.
 ### Beyond Religion by Dalai Lama

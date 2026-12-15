@@ -1,3 +1,4 @@
+## Conflicts
 ### Same as Ever by Morgan Housel
 - Disagreement has less to do with what people know and more to do with what they have experienced. And since experiences will always be different, disagreement will be constant.
 Supercommunicators by Charles Duhigg
