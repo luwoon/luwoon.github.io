@@ -1,3 +1,4 @@
+## Liszt
 ### The Pianist's Guide to Pedaling by Joseph Banowetz
 - In a letter to Louis Kohler, Liszt wrote, "The entrance of the pedal after the striking of the chords (syncopated pedalling) is very much to be recommended especially in slow tempi.
 - Liszt's writing generally calls for a rich, full use of pedal, especially when it is needed as a support for long pedal points.

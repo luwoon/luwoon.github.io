@@ -1,3 +1,4 @@
+## Chopin
 ### Chopin: Pianist and Teacher by Jean-Jacques Eigeldinger
 - Suppleness was Chopin's great object. He repeated, without ceasing, during the lessons: 'easily, easily'. Stiffness exasperated him.
 - Chopin insisted above all on the importance of correct phrasing.

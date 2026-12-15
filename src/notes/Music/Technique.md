@@ -1,3 +1,4 @@
+## Technique
 ### Chopin: Pianist and Teacher by Jean-Jacques Eigeldinger
 - Chopin made me practise first of all constantly varying the attack of one single note, and showed me how he could obtain diverse sonorities from the same key, by striking it in twenty different ways.
 - The pivot is the index finger, which divides the hand in half when it spreads open.

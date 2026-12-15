@@ -1,3 +1,4 @@
+## Pedalling
 ### The Pianist's Bench by Boris Berman
 - Because of the more resonant nature of the piano’s lower register, the dampers stop the sound in the treble register sooner than they do in the bass. In a multilayered texture, therefore, a half-pedal change will help the pianist to get rid of some of the sounds in the higher register only.
 - Although pedalling through an ascending melody of this kind usually presents no problem, a descending melody requires more frequent changes of pedal to get rid of higher notes in the melody. Without these changes the lower notes might get obscured.

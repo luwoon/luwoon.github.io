@@ -1,3 +1,4 @@
+## Musician
 ### Great Pianists on Piano Playing by James Francis Cooke
 - There is a great need for more breadth in music study. The more a man knows, the more he has experienced, the wider his mental vision in all branches of human information, the more he will have to say.
 - He must have some vital message to convey to his audience or else his entire performance will prove meaningless, soulless, worthless.

@@ -1,3 +1,4 @@
+## Bach
 ### The Pianist's Bench by Boris Berman
 - With Bach, realizing the inner rhythmic structure is the most important task. The vast majority of his phrasing is iambic, or anacrustic, going from the weak to the strong.
 - Iambic phrasing propels the music forward. The point of this phrasing is to emphasize the forward motion of the phrase toward the downbeat, which will be lost if the upbeats become too heavy.

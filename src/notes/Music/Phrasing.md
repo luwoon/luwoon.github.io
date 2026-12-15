@@ -1,3 +1,4 @@
+## Phrasing
 ### Chopin: Pianist and Teacher by Jean-Jacques Eigeldinger
 - In a musical phrase composed of something like eight measures, the end of the eighth will generally mark the termination of the thought, that which, in language written or spoken, we should indicate by a fullpoint; here we should make a slight pause and lower the voice. The secondary divisions of this phrase of eight measures, occurring after each two or each four measures, require shorter pauses—that is to say, they require commas or semicolons.
 ### The Pianist's Bench by Boris Berman

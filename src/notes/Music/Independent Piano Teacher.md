@@ -1,3 +1,4 @@
+## Independent Piano Teacher
 ### The Independent Piano Teacher's Studio Handbook by Beth Gigante Klingenstein
 - Teachers who present themselves in a professional manner employ strong organizational skills, set up a well-planned studio space, prepare lessons carefully, dress appropriately, use confident body language, and develop and maintain professional studio documents.
 - Along with a kind and nurturing attitude, teachers need to maintain high teaching standards. Accepting mediocrity in students by not wishing to be hard on them will ultimately result in mediocrity in the studio. Successful teachers know how to balance kindness and high standards.

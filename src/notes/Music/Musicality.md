@@ -1,3 +1,4 @@
+## Musicality
 ### Chopin: Pianist and Teacher by Jean-Jacques Eigeldinger
 - Pianistically speaking, Liszt's place comes between Beethoven and Ravel, in a line of composers seeking essentially to give the piano a symphonic character. Chopin, rather, is Mozart's heir and Debussy's precursor.
 - A long note is stronger, as is also a high note. A dissonant is likewise stronger, and equally so a syncopated note. The ending of a phrase, before a comma, or a stop, is always weak. If the melody ascends, one plays crescendo, if it descends, decrescendo. Moreover, notice must be taken of natural accents. For instance, in a bar of two, the first note is strong, the second weak, in a bar of three the first strong and the two others weak.

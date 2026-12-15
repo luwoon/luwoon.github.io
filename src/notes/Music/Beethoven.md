@@ -1,3 +1,4 @@
+## Beethoven
 ### The Pianist's Guide to Pedaling by Joseph Banowetz
 - Presumably Hummel's partisans meant that Beethoven pedaled too much of the time and too long without lifting. The other report is Czerny's own remark that Beethoven used the pedal much more than he indicated in his scores, presumably meaning more often and in more (different) places.
 - Beethoven seems to have had certain uses particularly in mind, including sustaining the bass, improving the legato, creating a collective or composite sound, implementing dynamic contrasts, interconnecting sections or movements, blurring the sound through harmonic clashes, and even contributing to the thematic structure.

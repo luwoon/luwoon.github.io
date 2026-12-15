@@ -1,3 +1,4 @@
+## Teaching
 ### Great Pianists on Piano Playing by James Francis Cooke
 - Teachers should never fail to remember that their first consideration should be to make a musician. All unmusical playing is insufferable.
 - The first general rule for the teacher to observe in the practice of the beginner is to leave nothing undone to make the practice interesting and enthusiastic. The pupil should go to the keyboard alive with interest.

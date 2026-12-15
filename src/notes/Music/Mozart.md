@@ -1,3 +1,4 @@
+## Mozart
 ### The Pianist's Guide to Pedaling by Joseph Banowetz
 - As in playing Bach on the piano, the pedal in Mozart or Haydn must be imperceptible.
 - Slower passages with Alberti bass or other broken-chord figurations often need some degree of finger pedalling and/or damper pedal to avoid an overly dry sound.

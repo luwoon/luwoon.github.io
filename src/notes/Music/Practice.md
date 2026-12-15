@@ -1,3 +1,4 @@
+## Practice
 ### Chopin: Pianist and Teacher by Jean-Jacques Eigeldinger
 - It is useless to start learning scales on the piano with C major, the easiest to read, and the most difficult for the hand, as it has no pivot. Begin with one that places the hand at ease, with the longest fingers on the black keys, like B major for instance.
 - Chopin made his pupils practise scales with a full tone, as legato as possible, very slowly at first and only gradually advancing to a quicker tempo, and with metronomic evenness. To facilitate passing the thumb under the other fingers and passing the fingers over, the hand was to be given a corresponding turn inward.
