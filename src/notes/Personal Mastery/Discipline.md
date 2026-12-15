@@ -1,3 +1,4 @@
+## Discipline
 ### Atomic Habits by James Clear
 - Habits are the compound interest of self-improvement.
 - Rather than goals, focus on systems.

@@ -1,3 +1,4 @@
+## Focus
 ### A Path with Heart by Jack Kornfield
 - Boredom comes from the lack of attention.
 ### Awaken the Giant Within by Tony Robbins

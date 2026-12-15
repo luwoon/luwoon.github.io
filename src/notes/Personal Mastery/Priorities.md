@@ -1,3 +1,4 @@
+## Priorities
 ### Finish by Jon Acuff
 - The only way to accomplish a new goal is to feed it your most valuable resource: time. And what we never like to admit is that you do not just give time to something, you take it from something else. To be good at one thing you have to be bad at something else.
 - You need to decide ahead of time which activities in your life you can be bad at.

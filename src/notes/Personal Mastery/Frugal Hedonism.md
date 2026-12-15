@@ -1,3 +1,4 @@
+## Frugal Hedonism
 ### The Art of Frugal Hedonism by Annie Raser-Rowland
 - We have been convinced, not least by a vast marketing industry devoted specifically to the purpose, that we will be happy only if we have the latest gadget, a bigger house, a car that parks itself or a TV that swivels to face us if we shift from one end of the couch to the other. After all, the advertising industry exists to make us feel dissatisfied so that we buy more stuff.
 - Recognize value in experience, atmosphere, sensuality, or company.

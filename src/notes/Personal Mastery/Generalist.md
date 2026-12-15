@@ -1,3 +1,4 @@
+## Generalist
 ### Mastery by Robert Greene
 - The future in science does not lie in increased specialization, but rather in the combining and cross-fertilization of knowledge in various fields.
 - What this means is that all of us must possess different forms of knowledge and an array of skills in different fields, and have minds that are capable of organizing large amounts of information. The future belongs to those who learn more skills and combine them in creative ways.

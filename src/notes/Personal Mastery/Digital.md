@@ -1,3 +1,4 @@
+## Digital
 ### Deep Work by Cal Newport
 - Adopt a tool only if its positive impacts on these factors substantially outweigh its negative impacts.
 ### Digital Minimalism by Cal Newport

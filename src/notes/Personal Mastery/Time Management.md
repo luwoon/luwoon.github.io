@@ -1,3 +1,4 @@
+## Time Management
 ### Deep Work by Cal Newport
 - Put more thought into your leisure time. When it comes to your relaxation, do not default to whatever catches your attention at the moment, but instead dedicate some advance thinking to the question of how you want to spend your “day within a day.
 - Schedule every minute of your day.

@@ -1,3 +1,4 @@
+## Growth
 ### Awaken the Giant Within by Tony Robbins
 - I decided I would never again settle for less than I could be.
 - Any time you sincerely want to make a change, the first thing you must do is to raise your standards. The most important thing was changing what I demanded of myself. I wrote down all the things I would no longer accept and tolerate in my life, and all the things that I aspired to become.

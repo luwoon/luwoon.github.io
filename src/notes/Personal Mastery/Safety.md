@@ -1,3 +1,4 @@
+## Safety
 ### Becoming Bulletproof by Evy Poumpouras
 - When overseas, make sure you know a country’s version of 911.
 - Know where the nearest hospital or medical clinic is to you.

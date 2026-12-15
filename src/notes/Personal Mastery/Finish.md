@@ -1,3 +1,4 @@
+## Finish
 ### Finish by Jon Acuff
 - Though 100 percent start, only 8 percent finish.
 - The exercises that caused people to increase their progress dramatically were those that took the pressure off, those that did away with the crippling perfectionism that caused people to quit their goals. The less that people aimed for perfect, the more productive they became.

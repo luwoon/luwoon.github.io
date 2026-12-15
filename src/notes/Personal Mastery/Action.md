@@ -1,3 +1,4 @@
+## Action
 ### Beyond Belief by Martha Beck
 - Simply telling yourself you have control is not enough. Your brain needs direct evidence that change is possible. Every small victory that proves our actions matter helps build beliefs that override our default passivity.
 - What you need are targeted moments of control: small wins that prove to your mind that your actions matter, that change is possible, and that you are not helpless.

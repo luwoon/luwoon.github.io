@@ -1,3 +1,4 @@
+## Second Brain
 ### Building a Second Brain by Tiago Forte
 - If you try to save every piece of material you come across, you run the risk of inundating your future self with tons of irrelevant information. At the point, your Second Brain will be no better than scrolling through social media.
 - Capture Criteria #1: Does it inspire me? Inspiration is one of the most rare and precious experiences in life. It is the essential fuel for doing your best work, yet it is impossible to call up inspiration on demand.

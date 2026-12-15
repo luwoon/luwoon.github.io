@@ -1,3 +1,4 @@
+## Obstacles
 ### Atomic Habits by James Clear
 - If it is not actionable, it is not a problem. It is not a problem that can be solved.
 ### Clear Thinking by Shane Parish

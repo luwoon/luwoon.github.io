@@ -1,4 +1,5 @@
-## As a Man Thinketh by James Allen
+## Success
+### As a Man Thinketh by James Allen
 - Successful people put off gratification. They conceive goals, create plans, and execute these plans. They act independently, on their own initiative. They master their minds, and so master their circumstances.
 ### Can't Hurt Me by David Goggins
 - To unshackle your mind, ditch the victim's mentality forever. Own all aspects of your life completely.

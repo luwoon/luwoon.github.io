@@ -1,3 +1,4 @@
+## Discomfort
 ### Becoming Bulletproof by Evy Poumpouras
 - The intentional addition of microstressors in our personal lives can help strengthen our minds.
 ### Beyond Belief by Martha Beck

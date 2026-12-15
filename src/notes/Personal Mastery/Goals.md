@@ -1,3 +1,4 @@
+## Goals
 ### The Pursuit of Perfect by Tal Ben-Shahar
 - Set high goals that are difficult but attainable.
 - Psychologist Richard Hackman suggests that "the right place to be for maximum motivation is wherever it is that you have a fifty-fifty chance of success.

@@ -1,3 +1,4 @@
+## Mastery
 ### Mastery by Robert Greene
 - Masters excel by their ability to practice harder and move faster through the process, all of this stemming from the intensity of their desire to learn and from the deep connection they feel to their field of study. This intense connection and desire allows them to withstand the pain of the process—the self-doubts, the tedious hours of practice and study, the inevitable setbacks, the endless barbs from the envious. They develop a resiliency and confidence that others lack.
 - Masters return to a childlike state, their works displaying degrees of spontaneity and access to the unconscious, but at a much higher level than the child.

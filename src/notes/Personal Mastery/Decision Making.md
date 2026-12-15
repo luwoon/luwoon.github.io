@@ -1,3 +1,4 @@
+## Decision Making
 ### Awaken the Giant Within by Tony Robbins
 - Making a true decision means committing to achieving a result, and then cutting yourself off from any other possibility.
 - Most successful people make decisions rapidly because they are clear on their values and what they really want for their lives.

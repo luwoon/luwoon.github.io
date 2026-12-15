@@ -1,3 +1,4 @@
+## Creativity
 ### How to Make Your Brain Your Best Friend by Rachel Barr
 - Create without judgment. Embrace the act of creating purely for its own sake, without worrying about the outcome. Let go of perfectionism and allow yourself to produce work that may not be considered "good" by traditional standards.
 - Integrate creativity into your daily routine. Find small moments in your day to express yourself creatively, whether that is doodling, writing, or engaging in any other form of art. Aim for small, consistent efforts.
