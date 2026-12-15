@@ -1,3 +1,4 @@
+## Exposure
 ### Read This If You Want to Take Great Photographs by Henry Carroll
 - Exposure is the act of balancing your shutter speed, aperture, and ISO (International Organization for Standardization).
 - Shutter speed controls the length of time that light enters your camera.

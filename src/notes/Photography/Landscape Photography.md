@@ -1,3 +1,4 @@
+## Landscape Photography
 ### The Digital Photography Book by Scott Kelby
 - Only shoot in golden light. Well, not necessarily "golden light," but soft, beautiful, gorgeous light, and that only happens two times a day—thirty minutes or so before sunrise, and then for about 10 to 15 minutes after sunrise, and sunset, from around a full hour before to around an hour or so afterward. These are the two times of day when you get the soft, warm light and soft shadows that give professional-quality lighting for landscapes.
 - If I had to pick one f-stop for shooting landscapes, it would be an easy choice: it would be f/11 hands-down. It is an f-stop that lets you keep everything in focus throughout your image, and on most lenses, f/11 is a pretty sharp f-stop overall.

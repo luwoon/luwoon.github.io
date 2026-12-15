@@ -1,3 +1,4 @@
+## Travel Photography
 ### The Digital Photography Book by Scott Kelby
 - The problem with capturing something so large is that you are surrounded by distracting stuff—everything from tourists to street lamps. That is why I recommend zooming in and focusing on just one important part of the structure, bringing the viewer something they would not see if they were just standing there.
 - Frame your shots to avoid any clutter and noise, and watch for distracting elements that sneak into the top and sides of your frame.

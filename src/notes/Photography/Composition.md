@@ -1,3 +1,4 @@
+## Composition
 ### Read This If You Want to Take Great Photographs by Henry Carroll
 - Use leading lines to draw the viewer to key elements.
 - Horizontal pictures encourage our eyes to move from side to side, while vertical pictures make them move up and down. Match the format of your picture to the dominant lines.

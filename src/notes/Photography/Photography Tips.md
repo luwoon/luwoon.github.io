@@ -1,3 +1,4 @@
+## Photography Tips
 ### Light Gesture and Color by Jay Meisel
 - Show others not just the superficial, but the details, the meanings, and the implications of all that you look at: the wetness, reflectivity, and power of water; the subtlety of clouds; the texture of the bark of the tree; the delightful surface of a finished piece of wood; the smoothness of a baby; the rough, ragged face of the aged; or the aerial perspective of diminishing clarity in a series of mountains.
 - Think revelation, not replication.
