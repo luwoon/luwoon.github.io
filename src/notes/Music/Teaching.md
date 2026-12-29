@@ -145,6 +145,9 @@
 - Understanding theory helps to interpret pieces. Those who recognize a modulation or unusual chord progression may be influenced to use dynamics or rubato differently than those who are unaware of the musical content of the piece.
 - Memorization is improved when chords, harmonic progressions, melodic patterns, key changes, etc. can be identified.
 - Sight-playing ability improves dramatically with a more complete understanding of musical patterns and a more highly developed vocabulary of intervals, chords, cadences, and form.
+### The Inner Game of Tennis by Timothy Gallwey
+- I too admit to overteaching as a new pro, but one day when I was in a relaxed mood, I began saying less and noticing more. To my surprise, errors that I saw but did not mention were correcting themselves without the student ever knowing he had made them.
+- I realized that sometimes my verbal instructions seemed to decrease the probability of the desired correction occurring.
 ### The Little Book of Talent by Daniel Coyle
 - Becoming a better teacher or coach:
   - Use the first few seconds to connect on an emotional level. Effective teaching is built on trust. There are lots of tools to connect on an emotional level—eye contact, body language, empathy, and humour being some of the most effective—but whatever you use, make sure you prioritize that connection above all else. Before you can teach, you have to show that you care.
