@@ -1,0 +1,33 @@
+## Inner Game
+### The Inner Game of Tennis by Timothy Gallwey
+- Neither mastery nor satisfaction can be found in the playing of any game without giving some attention to the relatively neglected skills of the inner game. This is the game that takes place in the mind of the player, and it is played against such obstacles as lapses in concentration, nervousness, self-doubt and self-condemnation. In short, it is played to overcome all habits of mind which inhibit excellence in performance.
+- The player of the inner game comes to value the art of relaxed concentration above all other skills; he discovers a true basis for self-confidence; and he learns that the secret to winning any game lies in not trying too hard. He aims at the kind of spontaneous performance which occurs only when the mind is calm and seems at one with the body, which finds its own surprising ways to surpass its own limits again and again.
+- Images are better than words, showing better than telling, too much instruction worse than none, and that trying often produces negative results.
+- The best of them know that their peak performance never comes when they are thinking about it.
+- Relaxed concentration is the supreme art because no art can be achieved without it, while with it, much can be achieved.
+- Someone playing “out of his mind” is more aware of the ball, the court and, when necessary, his opponent. But he is not aware of giving himself a lot of instructions, thinking about how to hit the ball, how to correct past mistakes or how to repeat what he just did. He is conscious, but not thinking, not over-trying. A player in this state knows where he wants the ball to go, but he does not have to “try hard” to send it there. The “hot streak” usually continues until he starts thinking about it and tries to maintain it; as soon as he attempts to exercise control, he loses it.
+- His mind is so concentrated, so focused, that it is still. It becomes one with what the body is doing, and the unconscious or automatic functions are working without interference from thoughts. The concentrated mind has no room for thinking how well the body is doing, much less of the how-to’s of the doing.
+- The skill of mastering the art of effortless concentration is invaluable in whatever you set your mind to.
+- This is the nub of the problem: Self 1 does not trust Self 2, even though it embodies all the potential you have developed up to that moment and is far more competent to control the muscle system than Self 1.
+- By thinking too much and trying too hard, Self 1 has produced tension and muscle conflict in the body. 
+- It is the constant "thinking" activity of Self 1 which causes interference with the natural capabilities of Self 2. 
+- Learn to trust Self 2 to perform at its best and learn from both successes and failures.
+- It is Self 1’s mistrust of Self 2 which causes both the interference called “trying too hard” and that of too much self-instruction. The first results in using too many muscles, the second in mental distraction and lack of concentration. Clearly, the new relationship to be established with ourselves must be based on the maxim “Trust thyself.”
+- Trusting your body in tennis means letting your body hit the ball. The key word is let. You trust in the competence of your body and its brain, and you let it swing the racket. 
+- The other possibility is to learn to look up to Self 2. This is the attitude of respect based on true recognition of its natural intelligence and capabilities. 
+- Learn to see “nonjudgmentally”—that is, to see what is happening rather than merely noticing how well or how badly it is happening. This overcomes “trying too hard.”
+- Man is a thinking reed but his great works are done when he is not calculating and thinking. 
+- Quieting the mind means less thinking, calculating, judging, worrying, fearing, hoping, trying, regretting, controlling, jittering or distracting. 
+- The first skill to learn is the art of letting go the human inclination to judge ourselves and our performance as either good or bad. 
+- It is the initial act of judgment which provokes a thinking process. 
+- Letting go of judgments does not mean ignoring errors. It simply means seeing events as they are and not adding anything to them.
+- This process can be slowed by using descriptive but nonjudgmental words to describe the events you see.
+- Judgment results in tightness, and tightness interferes with the fluidity required for accurate and quick movement. Relaxation produces smooth strokes and results from accepting your strokes as they are, even if erratic.
+- Positive and negative evaluations are relative to each other. It is impossible to judge one event as positive without seeing other events as not positive or as negative. There is no way to stop just the negative side of the judgmental process.
+- Ending judgment means you neither add nor subtract from the facts before your eyes. Things appear as they are—undistorted. 
+- There is a more natural process of learning and performing waiting to be discovered. It is waiting to show what it can do when allowed to operate without interference from the conscious strivings of the judgmental self.
+- The less fear and doubt are embedded in the instructional process, the easier it will be to take the natural steps of learning.
+- As a consequence, we are apt to lose access to the direct pathway to the muscle memory that carries a more complete knowledge of the desired action. 
+- If we let ourselves lose touch with our ability to feel our actions, by relying too heavily on instructions, we can seriously compromise our access to our natural learning processes and our potential to perform. Instead, if we hit the ball relying on the instincts of Self 2, we reinforce the simplest neural pathway to the optimal shot.
+- Focus is not achieved by staring hard at something. It is not trying to force focus, nor does it mean thinking hard about something. Natural focus occurs when the mind is interested. When this occurs, the mind is drawn irresistibly toward the object (or subject) of interest. It is effortless and relaxed, not tense and overly controlled.
+- I know of no better way to begin to deal with anxiety than to place the mind on one’s breathing process. Anxiety is fear about what may happen in the future, and it occurs only when the mind is imagining what the future may bring. But when your attention is on the here and now, the actions which need to be done in the present have their best chance of being successfully accomplished, and as a result the future will become the best possible present.
